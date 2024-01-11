@@ -1,6 +1,4 @@
-# Meeting notes
-
-## 2024-01-11
+# 2024-01-11
 **Gothenburg:**   
 **Linköping:**  
 **Lund:**  
