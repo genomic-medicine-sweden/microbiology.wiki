@@ -13,7 +13,7 @@
    - Will start with having status updates meetings, hope to add some more progress tracking going forward
    - Will try to keep all notes and info in this repo
 
-2. Status round - Progress, near future plans and who is the involved devs
+2. Status round - Progress, near future plans and who are the contributing devs
    - **JASEN**
    - **Bonsai**
    - **Taxprofiler**
