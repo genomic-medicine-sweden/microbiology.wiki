@@ -1,3 +1,22 @@
+# 2024-01-25
+**Gothenburg:**  
+**Linköping:**  
+**Lund:**  
+**Stockholm:**  
+**Uppsala:**  
+**Umeå:**  
+**Örebro:** 
+
+**Agenda:**
+1. Status round - Progress, near future plans and who are the contributing devs
+   - **JASEN**
+   - **Bonsai**
+   - **Taxprofiler**
+   - **Meta-vis**
+   - **Meta-val**
+   - **GMS 16S**
+   - **GMS Artic**
+
 # 2024-01-11
 **Gothenburg:**  
 **Linköping:**  
@@ -33,9 +52,9 @@
      - Working on validating the different classifiers
      - Lili will meet with GU to be able to share databases on the NGP
    - **Meta-vis**
-     - Isak main back-dev now paternal leave
+     - Isak main back-dev now on paternal leave. We will have to see if someone else from GBG will take over.
      - Sthlm might be able to get a full stack dev 
-     - Jonas from Lund also involved
+     - Jonas from Lund also involved in the dev process
    - **Meta-val**
      - Have the test data in place. Adding more modules to the nf workflow. Lily sole dev currently
      - Hopefully a first release before summer
