@@ -1,11 +1,11 @@
 # 2024-01-11
-**Gothenburg:**   
+**Gothenburg:** Daniel  
 **Linköping:**  
-**Lund:**  
-**Stockholm:**  
+**Lund:** Markus, Ryan
+**Stockholm:** Lili, Sofia, Tanja, Anders, Samuel
 **Uppsala:**  
 **Umeå:**  
-**Örebro:**  
+**Örebro:** Amaya, Olivia
 
 **Agenda:**
 1. Change of coordinator
@@ -15,9 +15,38 @@
 
 2. Status round - Progress, near future plans and who are the contributing devs
    - **JASEN**
+     - Samuel adding a repport to output
+     - Samuel happy to help improve the continuous integration of the JASEN repo.
+     - Just got out 7.4 with tuberculosis support, lineage and AMR prediction - Ryan developer
+     - Have developed an in-house DB for TB. TB-profiler is used to build it from a CSV file. DB is sharable throughout GMS
+     - Continuous integration with Bonsai
    - **Bonsai**
+     - Just released second beta version. Contains support for JASEN. 
+     - Prediction of TB
+     - Starting to use Bonsai for clinical diagnostics
+     - Sthlm also trying to get it installed
+     - Will currently stay at the CG lund Github org.
+     - Markus is lead dev with help from Ryan and Alex
    - **Taxprofiler**
+     - Will today start with improving the long read support. Aim of release in March/April. Together with Lili.
+     - Working on establishing joint databases for the common classifiers.
+     - Working on validating the different classifiers
+     - Lili will meet with GU to be able to share databases on the NGP
    - **Meta-vis**
+     - Isak main back-dev now paternal leave
+     - Sthlm might be able to get a full stack dev 
+     - Jonas from Lund also involved
    - **Meta-val**
+     - Have the test data in place. Adding more modules to the nf workflow. Lily sole dev currently
+     - Hopefully a first release before summer
    - **GMS 16S**
+     - Waiting for Frans to come back from parental leave
+     - Might be possible to do a joint visualiser with taxprofiler (meta-vis)
    - **GMS Artic**
+     - Still some pull-requests that need to be finalised, for instance nanopore support
+     - Joy and Isak on parental leave
+     - Tanja will leave for new job in February.
+     - Anders L is meeting with Carlo at FoHM to hear what their plans are
+
+3. Other
+   - Nothing for today
