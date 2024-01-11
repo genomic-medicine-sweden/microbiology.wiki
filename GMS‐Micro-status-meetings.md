@@ -1,8 +1,8 @@
 # 2024-01-11
-**Gothenburg:** Daniel  
+**Gothenburg:**  
 **Linköping:**  
-**Lund:** Markus, Ryan
-**Stockholm:** Lili, Sofia, Tanja, Anders, Samuel
+**Lund:** Markus, Ryan  
+**Stockholm:** Lili, Sofia, Tanja, Anders, Samuel  
 **Uppsala:**  
 **Umeå:**  
 **Örebro:** Amaya, Olivia
