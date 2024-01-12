@@ -13,6 +13,7 @@
    - **Bonsai**
    - **Taxprofiler**
      - Added new nf-core template (Sofia, Lili) + patch release (James)
+     - KrakenUniq one day to finish with the current cluster resources. 
    - **Meta-vis**
    - **Meta-val**
    - **GMS 16S**
