@@ -12,6 +12,7 @@
    - **JASEN**
    - **Bonsai**
    - **Taxprofiler**
+     - Added new nf-core template (Sofia, Lili) + patch release (James)
    - **Meta-vis**
    - **Meta-val**
    - **GMS 16S**
