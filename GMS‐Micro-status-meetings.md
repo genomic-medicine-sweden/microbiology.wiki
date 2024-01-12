@@ -63,7 +63,7 @@
      - Might be possible to do a joint visualiser with taxprofiler (meta-vis)
    - **GMS Artic**
      - Still some pull-requests that need to be finalised, for instance nanopore support
-     - Joy and Isak on parental leave
+     - Jyo on partial and Isak on full parental leave
      - Tanja will leave for new job in February.
      - Anders L is meeting with Carlo at FoHM to hear what their plans are
 
