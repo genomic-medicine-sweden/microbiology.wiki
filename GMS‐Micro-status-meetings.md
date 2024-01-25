@@ -12,11 +12,11 @@
    - **JASEN**
    - **Bonsai**
    - **Taxprofiler**
-     - Added new nf-core template (Sofia, Lili) + patch release 1.1.3 (James)
-     - KrakenUniq one day to finish with the current cluster resources. 
-     - Patch release 1.1.4 with bug fixes for kaiju and samtools_fastq modules (Sofia, Lili).
-     - Splitting of long-read and short-read databases.csv (Lili)
-     - Started testing mmseqs2 classifier for long-reads. (Sofia)
+     - Sofia and Lili added new nf-core template + patch release 1.1.3 (James)
+     - Sofia tested KrakenUniq with the current cluster resources, it took one day to finish.
+     - Sofia did a patch release 1.1.4 with bug fixes for kaiju and samtools_fastq modules.
+     - Lili is working with splitting of long-read and short-read databases.csv 
+     - Sofia started testing mmseqs2 classifier for long-reads.
    - **Meta-vis**
    - **Meta-val**
    - **GMS 16S**
