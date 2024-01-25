@@ -1,11 +1,12 @@
 # 2024-01-25
-**Gothenburg:**  
-**Linköping:**  Jyotirmoy
-**Lund:**  
-**Stockholm:** Lili, Sofia, Tanja, Samuel
+**Gothenburg:** Daniel Schmidt
+**Linköping:**  
+**Lund:** 
+**Stockholm:** Lili, Sofia, Tanja, Samuel  
 **Uppsala:**  
-**Umeå:**  Katja
-**Örebro:** Olivia
+**Umeå:**  Katja## # ``
+**Örebro:** Amaya, Olivia
+
 
 **Agenda:**
 1. Status round - Progress, near future plans and who are the contributing devs
