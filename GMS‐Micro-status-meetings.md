@@ -12,7 +12,7 @@
 1. Status round - Progress, near future plans and who are the contributing devs
    - **JASEN**
       - Samuel is working on the CI, discussion how to set up testing the dbs. Minimal version of databases.
-      - Mårten and Olivia have been testing it, discussion about installation
+      - Mårten and Olivia have been testing to istall jasen, discussion about installation issues.
    - **Bonsai**
    - **Taxprofiler**
      - Sofia and Lili added new nf-core template + patch release 1.1.3 (James)
