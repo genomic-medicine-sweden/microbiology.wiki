@@ -5,7 +5,7 @@
 **Stockholm:** Lili, Sofia, Tanja, Samuel  
 **Uppsala:**  
 **Umeå:**  Katja                            
-**Örebro:** Amaya, Olivia
+**Örebro:** Olivia, Mårten
 
 
 **Agenda:**
