@@ -1,5 +1,5 @@
 # 2024-01-25
-**Gothenburg:** Daniel Schmidt          
+**Gothenburg:** Daniel          
 **Linköping:**  
 **Lund:**                                
 **Stockholm:** Lili, Sofia, Tanja, Samuel  
