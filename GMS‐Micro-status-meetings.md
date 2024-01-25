@@ -1,10 +1,10 @@
 # 2024-01-25
-**Gothenburg:** Daniel Schmidt
+**Gothenburg:** Daniel Schmidt          
 **Linköping:**  
 **Lund:** 
 **Stockholm:** Lili, Sofia, Tanja, Samuel  
 **Uppsala:**  
-**Umeå:**  Katja## # ``
+**Umeå:**  Katja                            
 **Örebro:** Amaya, Olivia
 
 
@@ -28,12 +28,12 @@
    - **GMS Artic**
 
 # 2024-01-11
-**Gothenburg:** Daniel Schmidt
+**Gothenburg:** Daniel Schmidt           
 **Linköping:**  
-**Lund:** Markus, Ryan  
-**Stockholm:** Lili, Sofia, Tanja, Anders, Samuel  
-**Uppsala:**  
-**Umeå:**  
+**Lund:** Markus, Ryan           
+**Stockholm:** Lili, Sofia, Tanja, Anders, Samuel            
+**Uppsala:**                 
+**Umeå:**          
 **Örebro:** Amaya, Olivia
 
 **Agenda:**
