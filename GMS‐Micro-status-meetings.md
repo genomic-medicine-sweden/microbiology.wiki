@@ -1,3 +1,27 @@
+# 2024-02-08
+**Gothenburg:**    
+**Linköping:**  
+**Lund:**                                
+**Stockholm:**  
+**Uppsala:**  
+**Umeå:**                         
+**Örebro:**  
+
+1. Status round - Progress, near future plans and who are the contributing devs
+   - **JASEN**
+   - **Bonsai**
+   - **Taxprofiler**
+   - **Meta-vis**
+   - **Meta-val**
+   - **GMS 16S**
+   - **GMS Artic**
+
+2. FoHM and SaRS-CoV-2 seqeuncing
+
+
+***
+
+
 # 2024-01-25
 **Gothenburg:** Daniel          
 **Linköping:**  
@@ -26,6 +50,10 @@
      - Lili has updated the repo with the latest nf-core template.
    - **GMS 16S**
    - **GMS Artic**
+
+
+***
+
 
 # 2024-01-11
 **Gothenburg:** Daniel Schmidt           
