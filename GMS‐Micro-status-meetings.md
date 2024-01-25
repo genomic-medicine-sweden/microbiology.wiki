@@ -1,29 +1,33 @@
 # 2024-01-25
 **Gothenburg:**  
-**Linköping:**  
+**Linköping:**  Jyotirmoy
 **Lund:**  
-**Stockholm:**  
+**Stockholm:** Lili, Sofia, Tanja, Samuel
 **Uppsala:**  
-**Umeå:**  
-**Örebro:** 
+**Umeå:**  Katja
+**Örebro:** Olivia
 
 **Agenda:**
 1. Status round - Progress, near future plans and who are the contributing devs
    - **JASEN**
+      - Samuel is working on the CI, discussion how to set up testing the dbs. Minimal version of databases.
+      - Mårten and Olivia have been testing it, discussion about installation
    - **Bonsai**
    - **Taxprofiler**
      - Sofia and Lili added new nf-core template + patch release 1.1.3 (James)
      - Sofia tested KrakenUniq with the current cluster resources, it took one day to complete.
      - Sofia did a patch release 1.1.4 with bug fixes for kaiju and samtools_fastq modules.
      - Lili is working with splitting of long-read and short-read databases.csv 
+     - Lili is working with nf-validation to replace input_check script.
      - Sofia started testing mmseqs2 classifier for long-reads.
    - **Meta-vis**
    - **Meta-val**
+     - Lili has updated the repo with the latest nf-core template
    - **GMS 16S**
    - **GMS Artic**
 
 # 2024-01-11
-**Gothenburg:**  
+**Gothenburg:** Daniel Schmidt
 **Linköping:**  
 **Lund:** Markus, Ryan  
 **Stockholm:** Lili, Sofia, Tanja, Anders, Samuel  
