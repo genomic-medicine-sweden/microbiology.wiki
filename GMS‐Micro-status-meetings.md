@@ -11,7 +11,7 @@
 **Agenda:**
 1. Status round - Progress, near future plans and who are the contributing devs
    - **JASEN**
-      - Samuel is working on the CI, discussion how to set up testing the dbs. Minimal version of databases.
+      - Samuel is working on the CI, discussion how to set up testing the databases. Minimal version of databases.
       - Mårten and Olivia have been testing to istall jasen, discussion about installation issues.
    - **Bonsai**
    - **Taxprofiler**
