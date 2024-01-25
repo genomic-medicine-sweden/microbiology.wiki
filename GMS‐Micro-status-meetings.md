@@ -13,7 +13,7 @@
    - **Bonsai**
    - **Taxprofiler**
      - Sofia and Lili added new nf-core template + patch release 1.1.3 (James)
-     - Sofia tested KrakenUniq with the current cluster resources, it took one day to finish.
+     - Sofia tested KrakenUniq with the current cluster resources, it took one day to complete.
      - Sofia did a patch release 1.1.4 with bug fixes for kaiju and samtools_fastq modules.
      - Lili is working with splitting of long-read and short-read databases.csv 
      - Sofia started testing mmseqs2 classifier for long-reads.
