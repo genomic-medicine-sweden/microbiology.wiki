@@ -1,23 +1,52 @@
 # 2024-02-08
-**Gothenburg:**    
-**Linköping:**  
+**Gothenburg:** Sanna   
+**Linköping:** Jenny, Halfdan, Jyotirmoy  
 **Lund:**                                
-**Stockholm:**  
-**Uppsala:**  
-**Umeå:**                         
-**Örebro:**  
+**Stockholm:** Samuel, Sofia, Lili  
+**Uppsala:**  Ida  
+**Umeå:** Katja  
+**Örebro:** Olivia, Mårten
 
 1. Status round - Progress, near future plans and who are the contributing devs
    - **JASEN**
+     - Working on improving the CI
+     - Establishing small test databases for this purpose
+     - Skåne is running the current version in prod (?) 
+     - Örebro is also getting it to run. Validating it now.
+     - Umeå is having the pipe installed and working. Now moving to testing it. Want to use it for MRSA samples sequenced with Nanopore. Katja is looking at adding this type of analysis to JASEN.
+     - Lund working on the containerisation of the pipelines, getting them more easily uploaded to places like dockerhub.
    - **Bonsai**
+     - Stockholm is currently trying to get it installed and tested
    - **Taxprofiler**
+     - A two-part release has recently been made. Fixing bugs in long-read use and a bug in centrifuge (James). Also have the nf-core template updated.
+     - GU is currently validating the pipeline for production (150 samples). Hospital wants it ASAP, but will hopefully happen in the next 6 month. Runtime is about 48h for all 150 samples.
+     - Örebro is running it for research purposes, working well. Not sure what the clinical need is. Probably will be added eventully
+     - Linköping is setting up the pipeline for validation.
    - **Meta-vis**
+     - Slow since lack of people (parental leave). Will pick up soon.
    - **Meta-val**
+     - Have had some issues with large test data interfering with github actions.
+     - Will start working on the kracken2 reads.
    - **GMS 16S**
+     - Frans most likely back in Feb.
    - **GMS Artic**
+     - Fixing some issues with the nanopore module. Sofia will be involved in testing.
+     - Q from Mårten: Are the nanopore and Illumina workflows in sync? Same workflow after consensus?
+       - A: They are separate. Might be possible to have them in sync, bu there are no requests for this as of now.
 
-2. FoHM and SaRS-CoV-2 seqeuncing
+2. FoHM and SaRS-CoV-2 sequencing
+    - GENSAM platform can analyse Illumina and Nanopore data
+    - One will be able to download consensus and typing information through a portal
+    - Ambition is to connect more to NGP and do reporting back via this - February
+    - Aim to offer download of analysis via an API - 2024
+    - Umeå has tried to use GENSAM, but today it is quite cumbersome and manual. Also the report is one per sample.
 
+3. Other
+    - Regarding the NGP. When will it be possible to install and run things like JASEN there?
+     - Isak worked a lot on it before. Not sure the status now.
+     - Örebro and Linköping got asked if we could run national outbreak analysis on the NGP, but not sure how to proceed.
+       - Contact Per Sikora in GU and ask for help setting this up.
+       - Halfdan had contact with Jens and Per Fahlberg in GU and asked about storage, but not sure about the compute part.
 
 ***
 
