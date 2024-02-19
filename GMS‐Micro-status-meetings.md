@@ -1,3 +1,26 @@
+# 2024-02-22
+**Gothenburg:**    
+**Linköping:**  
+**Lund:**                           
+**Stockholm:**  
+**Uppsala:**   
+**Umeå:**  
+**Örebro:** 
+
+1. Status round - Progress, near future plans and who are the contributing devs
+   - **JASEN**  
+   - **Bonsai**  
+   - **Taxprofiler**  
+   - **Meta-vis**  
+   - **Meta-val**  
+   - **GMS 16S**
+     - Who are interested in continuing development?  
+   - **GMS Artic**  
+
+2. National outbreak analysis on the NGP - Örebro & Linköping
+
+***
+
 # 2024-02-08
 **Gothenburg:** Sanna   
 **Linköping:** Jenny, Halfdan, Jyotirmoy  
