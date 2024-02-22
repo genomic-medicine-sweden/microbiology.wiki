@@ -2,7 +2,7 @@
 **Gothenburg:** Sanna   
 **Linköping:** Jyo  
 **Lund:** Jonas, Ryan, Markus                          
-**Stockholm:**  Sofia. 
+**Stockholm:**  Sofia  
 **Uppsala:**   
 **Umeå:** Katja  
 **Örebro:** Oliva
