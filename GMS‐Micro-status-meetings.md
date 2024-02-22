@@ -1,23 +1,36 @@
 # 2024-02-22
-**Gothenburg:**    
-**Linköping:**  
-**Lund:**                           
-**Stockholm:**  
+**Gothenburg:** Sanna   
+**Linköping:** Jyo  
+**Lund:** Jonas, Ryan, Markus                          
+**Stockholm:**  Sofia. 
 **Uppsala:**   
-**Umeå:**  
-**Örebro:** 
+**Umeå:** Katja  
+**Örebro:** Oliva
 
 1. Status round - Progress, near future plans and who are the contributing devs
-   - **JASEN**  
-   - **Bonsai**  
-   - **Taxprofiler**  
-   - **Meta-vis**  
-   - **Meta-val**  
+   - **JASEN** 
+     - Working on the TB workflow
+     - Serotype finder for E. coli
+     - Documenting the workflow in a flowchart 
+   - **Bonsai**
+     - No plans right now to move this to the GMS github. Still in the dev phase  
+   - **Taxprofiler**
+     - Lili is working on moving from input sample sheet. Bioconda recipes for nanopore together with James. Any nanopore classifiers from this group?  
+   - **Meta-vis**
+     - Meeting today with Lund and Sthlm to discuss how to move forward. New resource in Lund, Lokesh. Frontend dev in Sthlm back from parental leave (Moe)
+   - **Meta-val**
+     - Lili has added kraken tools as a model to extract kraken reads  
    - **GMS 16S**
-     - Who are interested in continuing development?  
-   - **GMS Artic**  
+     - Who are interested in continuing development?
+       - Not anyone in the meeting who are directly interested in dev.
+       - In Lund, it is one of the tools being evaluated for use, and if decided on want to integrate it into the current workflows.
+       - Stockholm in a similar position as Lund - There is a request for it in the clinic  
+   - **GMS Artic**
+     - Jyo working on the pipe, and if people have good testing data Jyo is interested. Sofia in Stockholm has some.
+     - Nanopore issues is now working  
 
 2. National outbreak analysis on the NGP - Örebro & Linköping
+  - Mårten is the lead on this question. Currently on Sportlov.
 
 ***
 
