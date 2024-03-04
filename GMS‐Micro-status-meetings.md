@@ -30,7 +30,7 @@
      - Nanopore issues is now working  
 
 2. National outbreak analysis on the NGP - Örebro & Linköping
-  - Mårten is the lead on this question. Currently on Sportlov.
+    - Mårten is the lead on this question. Currently on Sportlov.
 
 ***
 
