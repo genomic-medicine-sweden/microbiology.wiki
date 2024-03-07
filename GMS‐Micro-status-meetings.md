@@ -1,3 +1,46 @@
+# 2024-03-07
+**Gothenburg:** Daniel   
+**Linköping:** Jyo  
+**Lund:** Markus, Ryan, Jonas                         
+**Stockholm:**  Samuel  
+**Uppsala:** Ida  
+**Umeå:**  
+**Örebro:** Oliva
+
+1. Status round - Progress, near future plans and who are the contributing devs
+  - **JASEN**  
+    - Finished the CI pipeline. Now working on a static reporting tool.
+    - Now there is a how-to guide on merging the reference databases for the setup. Working on automatic make
+    - Ryan will get in tough with Katja regarding the Nanopore workflow
+  - **Bonsai**
+    - Getting ready to support supporting tuberculosis variants
+    - Support for annotation of resistance to variants
+    - Hoping to do a release at the end of the month.
+    - Lund is working on a JASEN/Bonsai validation for internal use
+    - Is Bonsai going to be the official front end for JASEN output? Anders can bring question to Paula
+      - Bonsai itself is built with flexibility in mind to be used for multiple species and to be used in multiple CG locations
+      - Very welcome for anyone to contribute to the repo at CG Lund. 
+      - At this stage in the development there are still some Lund specific integrations part of it, this is easier to work with in the Lund repo.
+  - **Taxprofiler**
+    - Worked on the new NF-core validation template
+  - **Meta-vis**
+    - Lokesh at Lund joining in in to do wire-frame together with Moe in Stockholm
+  - **Meta-val**
+  - **GMS 16S**
+    - Frans back beginning of April
+    - Sthlm interested in using the pipe, if so want to add a resource to dev
+  - **GMS Artic**
+    - Last week Jyo and Sofia have corrected some GitHub actions. Need to run this action manually, but works for now
+    - Working on the medaka pipeline, waiting for feedback from Sofia
+ 
+2. National outbreak analysis on the NGP - Örebro & Linköping
+    - Mårten is the lead on this question, some progress have been made.
+
+3. For next meeting will try to do a small inventory of which pipes are in use (or decided to not use) at each node
+
+***
+
+
 # 2024-02-22
 **Gothenburg:** Sanna   
 **Linköping:** Jyo  
