@@ -2,8 +2,8 @@
 **Gothenburg:** Sanna  
 **Linköping:** Jyo  
 **Lund:** Markus, Jonas, Ryan                     
-**Stockholm:** Samuel, Lili
-**Uppsala:** Ida
+**Stockholm:** Samuel, Lili  
+**Uppsala:** Ida  
 **Umeå:**  
 **Örebro:** Olivia, Mårten
 
