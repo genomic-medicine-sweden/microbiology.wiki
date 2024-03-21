@@ -5,7 +5,7 @@ Done in March 2024
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
 |nf-core/taxprofiler| Shotgun metagenomics | In validation | Both |
-|*in-house sars cov wrapper*| wrapper around artic, Sars-CoV-2 typing |  Clinical |
+|*in-house sars cov wrapper*| wrapper around artic, Sars-CoV-2 typing | | Clinical |
 |HICCOP| Hiv typing | In use | Clinical |
 |hcv resfind| HCV resistance profiling | In use | Clinical |
 |cmv resfind| CMV resistance profiling | In use | Clinical |
