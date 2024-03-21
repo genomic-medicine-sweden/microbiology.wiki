@@ -16,7 +16,8 @@ Done in March 2024
 ### Stockholm
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
-|microSALT| Microbial WGS eppityping and resistance gene detection | Will be replaced with JASEN (Q2 2024) | Both
+|microSALT| Microbial WGS eppityping and resistance gene detection | Will be replaced with JASEN (Q2 2024) | Both |
+|nf-core/taxprofiler| Shotgun metagenomics | | Both |
 
 ### Umeå
 | Pipeline | Description | Note | Clinical/Research |
