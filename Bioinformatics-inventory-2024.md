@@ -8,6 +8,10 @@ Done in March 2024
 ### Linköping
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
+|nf-core/taxprofiler| Shotgun metagenomics | In use at RÖ | Clinical |
+|GMS_16S| 16S metagenomics| interesting in the future| Clinical|
+|*in-house pipeline*|Sars-CoV-2 typing| In use at RÖ | Clinical|
+|*in-house pipeline* | tuberculosis variant analysis| In use at RÖ | Clinical|
 
 ### Lund
 | Pipeline | Description | Note | Clinical/Research |
