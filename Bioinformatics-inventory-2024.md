@@ -31,7 +31,7 @@ Done in March 2024
 |microSALT| Microbial WGS eppityping and resistance gene detection | Will be replaced with JASEN (Q2 2024) | Both |
 |nf-core/taxprofiler| Shotgun metagenomics | | Both |
 |MUTANT|Sars-CoV-2 typing |Wrapper on GMS-Artic|Clinical|
-|Time pipeline| Determining time of infection||Research|
+|Time pipeline| Determining time of HIV infection||Research|
 |GMS_16S| 16S metagenomics| Not implemented yet| Clinical|
 
 ### Umeå
