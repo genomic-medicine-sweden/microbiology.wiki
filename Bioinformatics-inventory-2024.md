@@ -1,4 +1,5 @@
 # Bioinformatics pipeline inventory
+Done in March 2024
 
 ### Gothenburg
 | Pipeline | Description | Note | Clinical/Research |
