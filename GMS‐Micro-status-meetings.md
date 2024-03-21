@@ -1,3 +1,46 @@
+# 2024-03-021
+**Gothenburg:** Sanna  
+**Linköping:** Jyo  
+**Lund:** Markus, Jonas, Ryan                     
+**Stockholm:** Samuel, Lili
+**Uppsala:** Ida
+**Umeå:**  
+**Örebro:** Olivia, Mårten
+
+1. Status round - Progress, near future plans and who are the contributing devs
+  - **JASEN**
+    - Various minor things, some tweak to output results. Getting it ready to take into prod at Lund
+    - Som additional annotations added   
+    - Stockholm also moving towards implementing in production
+    - Q from Samuel: Has someone else dealt with the scenarion of not knowing the organism a priori?
+      - Not so much one can do without knowing the organism. 7 loci MLST perhaps he only thing
+      - JASEN could probably be modified so it could do a "unknown organism" workflow. Should not be too much work.
+    - Q from Jonas: What is the status of the Klebsiella part?
+      Ryan has added some initial parts
+  - **Bonsai** 
+    - Same as JASEN really. Moving towards production in Lund 
+  - **Taxprofiler**  
+    - Nanopore classifier metamaps, now have a running conda for it. Building modules for it
+    - Will be a patch release tomorrow. Improving loading data into the databases. Will split into short and long read DBs 
+  - **Meta-vis**
+    - Will continue with Lokesh trying to help build some wireframes. Will be good to have a joint meeting to hash it out.  
+  - **Meta-val**
+    - Updated the nf-core templates. Will start adding the first modules soon
+  - **GMS 16S**  
+    - Frans back after easter
+    - Pipeline currently possible to output results
+  - **GMS Artic**  
+    - Updates are working
+
+2. [Bioinformatics inventory](https://github.com/genomic-medicine-sweden/microbiology/wiki/Bioinformatics-inventory-2024)
+
+3. National outbreak analysis on the NGP - Örebro & Linköping
+  - Mårten is in contact with Per S in GBG to set things up.
+  - There isn't a solid plan for what to build yet.
+  - BONSAI will be a part of it, but not fully up to speed on how this would be used
+  - Lund can demo BONSAI on the next GMS micro meeting
+
+
 # 2024-03-07
 **Gothenburg:** Daniel   
 **Linköping:** Jyo  
