@@ -1,8 +1,8 @@
-# 2024-03-021
+# 2024-03-21
 **Gothenburg:** Sanna  
 **Linköping:** Jyo  
 **Lund:** Markus, Jonas, Ryan                     
-**Stockholm:** Samuel, Lili  
+**Stockholm:** Samuel, Lili, Sofia
 **Uppsala:** Ida  
 **Umeå:**  
 **Örebro:** Olivia, Mårten
