@@ -41,6 +41,8 @@ Done in March 2024
 ### Uppsala
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
+|in-house pipeline|SARS-CoV-2 typing (Geneious workflow)|in use|Both|
+|in-house pipeline|16S (Geneious workflow with emu)|in validation|Both|
 
 ### Örebro
 | Pipeline | Description | Note | Clinical/Research |
