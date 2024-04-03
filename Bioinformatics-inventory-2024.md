@@ -37,6 +37,7 @@ Done in March 2024
 ### Umeå
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
+|epi2me-labs/wf-artic|SARS-CoV-2 typing|in use|clinical|
 
 ### Uppsala
 | Pipeline | Description | Note | Clinical/Research |
