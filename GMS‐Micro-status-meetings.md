@@ -1,17 +1,42 @@
 # 2024-04-04
-**Gothenburg:**  
-**Linköping:**  
-**Lund:**                   
-**Stockholm:**  
-**Uppsala:**  
-**Umeå:**  
-**Örebro:**
+**Gothenburg:** Daniel  
+**Linköping:** Halfdan, Jenny  
+**Lund:** Markus, Jonas                  
+**Stockholm:** Samuel, Lili, Sofia  
+**Uppsala:** Ida  
+**Umeå:** Katja   
+**Örebro:** Olivia, Mårten
 
 1. BONSAI demo from Lund
+  - Technical difficulties make it hard to do this
+  - Committed to demo next time
 
 2. Pipeline inventory
 
 3. Other
+  - Mårten:
+    - Have together with Per Sikora in Gothenburg started talking about how to use the NGP compute resource
+    - Will call to a start-up meeting together with the Gothenburg team.
+    - Those that want to be involved in such a meeting contact Mårten.
+    - No date yet, but hope for it to happen in a few weeks.
+  - Samuel:
+    - Currently looking into how JASEN is doing trimming (or not)
+    - Quality trimming might not always be needed, but adapter-trimming is probably always a good idea.
+  - Jonas:
+     - Have started working on the 16S nanopore using Frans gms_16s, working quite well.
+     - Was quite easy to have it set up
+     - Perhaps it is time to set up a dev group for the gms_16s development as many regions are or plan to use it.
+     - Can use next times meeting to try to organise a group
+  - Katja:
+    - Is now working on the nanopore support in JASEN. 
+    - Having some issues in downloading some model containers, working for Lund and Stockholm.
+  - Markus:
+    - Got a question from clinical micro if plasmids can be detected/characterized in JASEN. Does anybody have experience with it, know tools about it etc?
+    - Having the plasmid genomes in the kraken database is something. Some builds of the pre-built databases which have plasmids exists
+  - Lili:
+    - What is the HICOP pipeline for HIV typing?
+    - GBG in-house pipeline using a Stanford tool for HIV typing
+
 
 # 2024-03-21
 **Gothenburg:** Sanna  
