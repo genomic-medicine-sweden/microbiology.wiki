@@ -9,6 +9,10 @@
 
 1. BONSAI demo from Lund
 
+2. Pipeline inventory
+
+3. Other
+
 # 2024-03-21
 **Gothenburg:** Sanna  
 **Linköping:** Jyo  
