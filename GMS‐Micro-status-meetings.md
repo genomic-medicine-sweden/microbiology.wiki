@@ -1,3 +1,14 @@
+# 2024-04-04
+**Gothenburg:**  
+**Linköping:**  
+**Lund:**                   
+**Stockholm:**  
+**Uppsala:**  
+**Umeå:**  
+**Örebro:**
+
+1. BONSAI demo from Lund
+
 # 2024-03-21
 **Gothenburg:** Sanna  
 **Linköping:** Jyo  
