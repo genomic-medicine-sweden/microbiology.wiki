@@ -52,4 +52,12 @@ Done in March 2024
 ### Örebro
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
+|nf-core/taxprofiler|shotgun metagenomics|Implemented|Research|
+|JASEN|Bacterial typing|Not implemented ||
+|GMS_16S|16S metagenomics|Implemented|Research|
+|Ridom SeqSphere+|MRSA, MC|Implemented|Clinical|
+|1928 Diagnostics|MRSA, 16S, VRE,C.Diff|Implemented|Clinical|
+|CLC Genomics Workbench|GC-typing|Implemented|Clinical|
+|PubMLST/BIGSdb|MC|Implemented|Clinical|
+|GMS Artic|SARS-CoV-2|Implemented|Clinical (not in use)|
 
