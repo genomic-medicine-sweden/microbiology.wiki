@@ -16,10 +16,12 @@ Done in March 2024
 ### Linköping
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
-|nf-core/taxprofiler| Shotgun metagenomics | In use at RÖ | Clinical |
-|GMS_16S| 16S metagenomics| interesting in the future| Clinical|
-|*in-house pipeline*|Sars-CoV-2 typing| In use at RÖ | Clinical|
-|*in-house pipeline* | tuberculosis variant analysis| In use at RÖ | Clinical|
+|nf-core/taxprofiler| Shotgun metagenomics | In clinical validation | Clinical |
+|GMS_16S| 16S metagenomics| Interesting in the future | Clinical|
+|*in-house* SARS-CoV-2| SARS-CoV-2 typing| In use (will be replaced by upload to Gensam in 2024) | Clinical|
+|*in-house* Bacterial WGS typing| Species ID, MLST, spa, gene detection (MRSA, ESBL, VRE, NTM), SNP outbreak analysis | In use | Clinical|
+|*in-house* TB variants| Resistance (WHO) and lineage | In use | Clinical|
+|*in-house* NTM variants| Resistance in *M. abscessus* and *M. avium* complex | In use | Clinical|
 
 ### Lund
 | Pipeline | Description | Note | Clinical/Research |
