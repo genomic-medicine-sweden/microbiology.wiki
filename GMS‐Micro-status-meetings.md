@@ -8,8 +8,7 @@
 **Örebro:** Amaya, Olivia, Mårten, Frans, Paula
 
 1. BONSAI demo from Lund
-2. JASEN, general QC workflow
-3. GMS GitHub teams
+2. GMS GitHub teams -> Move to next week
 
 # 2024-04-04
 **Gothenburg:** Daniel  
