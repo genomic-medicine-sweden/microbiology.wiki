@@ -1,3 +1,15 @@
+# 2024-04-18
+**Gothenburg:**  
+**Linköping:**  
+**Lund:**                 
+**Stockholm:**  
+**Uppsala:**  
+**Umeå:**  
+**Örebro:** 
+
+1. BONSAI demo from Lund
+2. JASEN, general QC workflow
+
 # 2024-04-04
 **Gothenburg:** Daniel  
 **Linköping:** Halfdan, Jenny  
