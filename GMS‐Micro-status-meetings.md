@@ -1,9 +1,9 @@
 # 2024-04-18
-**Gothenburg:** Sanna 
-**Linköping:** Jenny, Jyo, Halfdan 
-**Lund:** Jonas, Ryan, Markus, Lokesh 
-**Stockholm:** Lili, Samuel, Sofia 
-**Uppsala:** Ida
+**Gothenburg:** Sanna  
+**Linköping:** Jenny, Jyo, Halfdan  
+**Lund:** Jonas, Ryan, Markus, Lokesh  
+**Stockholm:** Lili, Samuel, Sofia  
+**Uppsala:** Ida  
 **Umeå:**  
 **Örebro:** Amaya, Olivia, Mårten, Frans, Paula
 
