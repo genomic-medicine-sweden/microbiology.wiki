@@ -1,14 +1,15 @@
 # 2024-04-18
-**Gothenburg:**  
-**Linköping:**  
-**Lund:**                 
-**Stockholm:**  
-**Uppsala:**  
+**Gothenburg:** Sanna 
+**Linköping:** Jenny, Jyo, Halfdan 
+**Lund:** Jonas, Ryan, Markus, Lokesh 
+**Stockholm:** Lili, Samuel, Sofia 
+**Uppsala:** Ida
 **Umeå:**  
-**Örebro:** 
+**Örebro:** Amaya, Olivia, Mårten, Frans, Paula
 
 1. BONSAI demo from Lund
 2. JASEN, general QC workflow
+3. GMS GitHub teams
 
 # 2024-04-04
 **Gothenburg:** Daniel  
