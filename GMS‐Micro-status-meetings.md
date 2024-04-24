@@ -1,3 +1,15 @@
+# 2024-05-02
+**Gothenburg:**  
+**Linköping:**  
+**Lund:**  
+**Stockholm:**  
+**Uppsala:**  
+**Umeå:**  
+**Örebro:** 
+
+1. Demo of GMS_16S - Frans Wallin
+2. GitHub teams
+
 # 2024-04-18
 **Gothenburg:** Sanna  
 **Linköping:** Jenny, Jyo, Halfdan  
