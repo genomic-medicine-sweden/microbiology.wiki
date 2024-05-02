@@ -1,11 +1,11 @@
 # 2024-05-02
-**Gothenburg:**  
-**Linköping:**  
+**Gothenburg:** Daniel 
+**Linköping:** Jyo
 **Lund:**  
-**Stockholm:**  
+**Stockholm:** Sofia 
 **Uppsala:**  
-**Umeå:**  
-**Örebro:** 
+**Umeå:** Katja  
+**Örebro:**  Amaya, Olivia, Frans
 
 1. Demo of GMS_16S - Frans Wallin
 2. GitHub teams
