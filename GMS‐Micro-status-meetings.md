@@ -1,14 +1,27 @@
-# 2024-05-02
-**Gothenburg:** Daniel 
-**Linköping:** Jyo
+# 2024-05-30
+**Gothenburg:**    
+**Linköping:**  
 **Lund:**  
-**Stockholm:** Sofia 
+**Stockholm:**  
+**Uppsala:**   
+**Umeå:**  
+**Örebro:** 
+
+1. Demo of nf-core/taxprofiler + meta-val (Sofia and Lili)
+
+# 2024-05-02
+**Gothenburg:** Daniel  
+**Linköping:** Jyo  
+**Lund:** Jonas, Ryan  
+**Stockholm:** Sofia, Samuel  
 **Uppsala:**  
 **Umeå:** Katja  
 **Örebro:**  Amaya, Olivia, Frans
 
 1. Demo of GMS_16S - Frans Wallin
+  - Video is available on request
 2. GitHub teams
+  - Anders L will try to define GitHub teams more based on repos rather than developer location and use this as a basis for setting up code ownership
 
 # 2024-04-18
 **Gothenburg:** Sanna  
