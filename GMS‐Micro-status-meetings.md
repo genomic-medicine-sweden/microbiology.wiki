@@ -16,7 +16,7 @@
 **Stockholm:** Sofia, Samuel  
 **Uppsala:**  
 **Umeå:** Katja  
-**Örebro:**  Amaya, Olivia, Frans
+**Örebro:**  Amaya, Olivia, Frans, Mårten, Katharina
 
 1. Demo of GMS_16S - Frans Wallin
   - Video is available on request
