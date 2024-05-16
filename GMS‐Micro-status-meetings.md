@@ -9,6 +9,24 @@
 
 1. Demo of nf-core/taxprofiler + meta-val (Sofia and Lili)
 
+# 2024-05-16
+**Gothenburg:** Daniel,Erika  
+**Linköping:** Jyo  
+**Lund:** Jonas, Ryan, Markus 
+**Stockholm:** Sofia, Samuel  
+**Uppsala:**  Ida
+**Umeå:** Katja  
+**Örebro:**  Amaya, Olivia, Frans, Mårten, Katharina
+
+ **JASEN**
+Katja has adapted JASEN for Nanopore data. Will liaise with Amaya to decide exactly which tools to use.
+
+ **NGPc**
+Demo yesterday by NGPc-developers Jens and Per. Contact them for account (e.g. through slack-GMS-NGP-workgroup).
+
+
+
+
 # 2024-05-02
 **Gothenburg:** Daniel  
 **Linköping:** Jyo  
