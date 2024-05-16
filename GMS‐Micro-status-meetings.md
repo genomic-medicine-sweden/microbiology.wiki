@@ -16,7 +16,7 @@
 **Stockholm:** Sofia, Samuel  
 **Uppsala:**  Ida
 **Umeå:** Katja  
-**Örebro:**  Amaya, Olivia, Frans, Mårten, Katharina
+**Örebro:**  Amaya, Olivia, Frans, Mårten, Katharina, Paula
 
  **JASEN**
 Katja has adapted JASEN for Nanopore data. Flye and Medaka were added to assemble Nanopore reads, now checking other tools if they ae compatible with Nanopore and if there is a need to add additional ones. Will discuss this futher with Amaya in a separate meeting.
