@@ -19,7 +19,7 @@
 **Örebro:**  Amaya, Olivia, Frans, Mårten, Katharina
 
  **JASEN**
-Katja has adapted JASEN for Nanopore data. Will liaise with Amaya to decide exactly which tools to use.
+Katja has adapted JASEN for Nanopore data. Flye and Medaka were added to assemble Nanopore reads, now checking other tools if they ae compatible with Nanopore and if there is a need to add additional ones. Will discuss this futher with Amaya in a separate meeting.
 
  **NGPc**
 Demo yesterday by NGPc-developers Jens and Per. Contact them for account (e.g. through slack-GMS-NGP-workgroup).
