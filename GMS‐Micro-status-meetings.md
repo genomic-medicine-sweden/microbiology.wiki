@@ -25,8 +25,6 @@ Katja has adapted JASEN for Nanopore data. Flye and Medaka were added to assembl
 Demo yesterday by NGPc-developers Jens and Per. Contact them for account (e.g. through slack-GMS-NGP-workgroup).
 
 
-
-
 # 2024-05-02
 **Gothenburg:** Daniel  
 **Linköping:** Jyo  
