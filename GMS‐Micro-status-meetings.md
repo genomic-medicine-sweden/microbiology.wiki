@@ -1,13 +1,15 @@
 # 2024-05-30
-**Gothenburg:**    
-**Linköping:**  
-**Lund:**  
-**Stockholm:**  
-**Uppsala:**   
-**Umeå:**  
-**Örebro:** 
+**Gothenburg:** Sanna, Daniel   
+**Linköping:** Katharina, Jyo   
+**Lund:** Ryan, Jonas, Markus    
+**Stockholm:** Sofia, Lili, Samuel  
+**Uppsala:** Ida    
+**Umeå:** Katja   
+**Örebro:** Frans, Olivia, Paula, Mårten  
 
 1. Demo of nf-core/taxprofiler + meta-val (Sofia and Lili)
+2. Reference files for JASEN. What is a good way forward? Storing them in the JASEN repo, or generating them ourselves.
+  * Storing them at a third-party repo doesn't seem like a preferred solution
 
 # 2024-05-16
 **Gothenburg:** Daniel,Erika  
