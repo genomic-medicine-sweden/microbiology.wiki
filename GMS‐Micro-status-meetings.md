@@ -1,22 +1,56 @@
 # 2024-06-13
-**Gothenburg:** Isak  
-**Linköping:**  
-**Lund:**  
-**Stockholm:** Anders L,  
-**Uppsala:**     
-**Umeå:**   
-**Örebro:**  
+**Gothenburg:** Isak, Sanna  
+**Linköping:** Jyo   
+**Lund:** Ryan, Jonas, Markus  
+**Stockholm:** Anders L, Samuel, Sofia, Lili  
+**Uppsala:** Ida    
+**Umeå:** Katja  
+**Örebro:** Amaya, Olivia, Mårten, Katharina   
 
 1. Status round - Progress, near future plans and who are the contributing devs
-  - **JASEN**  
+  - **JASEN** 
+    - Bugfixing the TB workflow for BONSAI compatibility
+    - Updated TB-profiler to most recent version
+    - Fine tuning and stability
+    - Sample name can be kept regarding of seq top-ups
+    - Lund will start validating the TB workflow
+    - Linköping (Halfdan) have been trying to get JASEN running in a Windows environment
+    - Stockholm working (together with Örebro) on adding more organism workflows to JASEN
+    - Work on JASEN documentation, incl. software versions, as part of validation/accreditation is happening in Lund. In JASEN GMS repo.
   - **Bonsai**
+    - Polishing and getting ready for first release of TB.
+    - Improving the technical documentation incl. installation instructions.
   - **Taxprofiler**
-  - **Meta-vis**
+    - Some bug fixes for output formats
+    - Can now keep the intermediate bracken files (CLI flag)
+    - Happy to hear suggestions about additional classifiers
   - **Meta-val**
+    - Working on the mapping of the reads against the genomes
+  - **Meta-vis**
+    - Database backend now in place and populated with mock data
+    - Basic FAST-API instance running and working
+    - DB schema established
+    - Working on setting up access to other nodes (Sthlm)
+    - Getting ready for front end work
   - **GMS 16S**
+    - Frans has been looking at getting it installed at the NGP.
+    - Frans back from parental leave end of summer
+    - Samuel has been installing on WSL2 for testing purposes.
   - **GMS Artic**
+    - No updates on code-base
+    - Q: From which step in the pipe are people uploading consensus sequence from? Get back to Lili
 
 2. GMS micro coordinator role change. Anders -> Isak
+
+3. Other
+  - Pipeline versioning on the NGP. 
+    - We would need to be able to run different versions of pipelines to not force nodes to switch
+    - Using env modules could be a way forward
+    - One take away is that all of our GMS pieplines need to have good versioning and perhaps even packaging
+  - Human depletion/filtering
+    - Taxprofiler uses bowtie2 to map all reads to human genome. Some human read remain after in classification
+    - There is a tool called Hostile. Jonas is interested in testing this. Indications that it strikes a good balance between removing too much and too little
+    - Human SRA scrubber from NCBI has been tested by Ida. Was some human reads left as well.
 
 # 2024-05-30
 **Gothenburg:** Sanna, Daniel   
