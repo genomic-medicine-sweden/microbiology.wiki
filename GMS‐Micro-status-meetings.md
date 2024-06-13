@@ -1,3 +1,23 @@
+# 2024-06-13
+**Gothenburg:** Isak  
+**Linköping:**  
+**Lund:**  
+**Stockholm:** Anders L,  
+**Uppsala:**     
+**Umeå:**   
+**Örebro:**  
+
+1. Status round - Progress, near future plans and who are the contributing devs
+  - **JASEN**  
+  - **Bonsai**
+  - **Taxprofiler**
+  - **Meta-vis**
+  - **Meta-val**
+  - **GMS 16S**
+  - **GMS Artic**
+
+2. GMS micro coordinator role change. Anders -> Isak
+
 # 2024-05-30
 **Gothenburg:** Sanna, Daniel   
 **Linköping:** Katharina, Jyo   
