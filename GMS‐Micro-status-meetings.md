@@ -1,3 +1,43 @@
+# 2024-06-27
+## Present
+* Gbg: Isak, Daniel Schmidt, Paula
+* Ume: Katja
+* Skåne: Ryan, Markus
+* Sthlm: Samuel
+* Örebro: Paula M
+* Linköping: Jyo
+* Extra: Olivia
+
+## Project updates
+### JASEN
+* 0.8 Released yesterday https://github.com/genomic-medicine-sweden/jasen/releases/tag/v0.8.0
+### Bonsai
+* Updated to converge with Skåne's validation of the tool. Misc bug fixes and improvements like utiziling SampleID.
+### Taxprofiler
+* None
+### Meta-val
+* None
+### Meta-vis
+* Backend ready. Front-end still needs security access. Data handlers are being worked at.
+### GMS 16S
+* None
+* Multiple people are awaiting Frans (PL) return
+### Covid
+* None
+
+## Non-project work
+* Katja: Stuck on TB lab work. No current work on JASEN.
+* Samuel: Stuck on local IT updates. No current work on JASEN.
+
+
+## Other
+* NGPc is available in dev form. Everyone but Ume has access. Remember its for Dev and not Production (yet).
+* NGPc is being updated with optimization to improve IO
+* Request to add NGP University side access for Linköping. Currently only clinic works for them.
+* Introduce PLP Project WP3.2 (Ida, Olivia, Jyo) to status updates
+* Introduce VINNOVA Project MIMOSA (working name) (Olivia) to status updates. 
+Visualisation tool for geographical data. Agnostic. Built based on JASEN and Bonsai. Curently primed for Staphyllococcus. 
+
 # 2024-06-13
 **Gothenburg:** Isak, Sanna  
 **Linköping:** Jyo   
