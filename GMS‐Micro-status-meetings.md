@@ -1,5 +1,47 @@
 # 2024-06-27
 ## Present
+* Gbg: Daniel Schmidt, Erika Tång Hallbäck
+* Umeå: Katja
+* Skåne: Jonas, Markus
+* Sthlm: Samuel, Lili
+* Örebro: Paula M, Amaya
+* Linköping: Jyo, Leila
+
+## Project updates
+### JASEN
+* Lund: Not a lot of changes
+* Lund: TBProfiler released a fix for a critical bug, bumping the Jasen version.
+* Stockholm: Still occupied with internal matters, delaying the work on adding new organisms, installing locally and validating.
+* Gothenburg: Tried to install it
+* Örebro: Managed to install it, had some challenges with Bonsai, which were probably resolved.
+* Umeå: 
+  * Installed it previously.
+  * Starting to work on it again now. Will use Nanopore for MRSA.
+### Bonsai
+* Minor updates, filters etc. (Prio in Lund to validate methods atm.)
+### Taxprofiler
+* Will have the second major release in two weeks hopefully.
+  * Update all tools to latest version.
+  * Focus on long reads.
+### Meta-val
+* Added de novo-assembly and consensus calling.
+* Plan to add blasting too for verification.
+### Meta-vis
+* (Isak or other people involved not here today)
+### GMS 16S
+* Some meetings to plan putting into production on local cluster.
+### Covid
+* Jyo: No updates since before the vacation.
+
+## Non-project work
+* Jyo: PLP project to detect AMR on metagenomic data (initially long read, but short read also in the plans)
+* There's a tool for outbreak alerting. Olivia might present on that next week.
+
+## Other
+* Remember the PLP retreat in Aronsborg in the end of August.
+
+# 2024-06-27
+## Present
 * Gbg: Isak, Daniel Schmidt, Paula
 * Ume: Katja
 * Skåne: Ryan, Markus
