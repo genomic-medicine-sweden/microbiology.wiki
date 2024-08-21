@@ -1,3 +1,51 @@
+# 2024-08-21
+Present
+Active: Isak, Ida K, Lili AL, Markus J, Katja S, Mårten L, Ryan, Ida, Dani
+Listeners: Amaya, Paula, Samuel, Erika, Katharina
+
+
+Project updates
+JASEN
+Katja: Added Nanopore data, doing QC track. + sharing samples w Amaya
+Ryan: (PRP+JASEN) Saureus validation 100 samples. TB 50%. Ecoli validation starting.
+S.Aureus weeks from finalisation.
+TB a few month(s).
+Ida: Installing JASEN local cluster testing nanopore support.
+Dani: Installing JASEN local cluster
+
+Bonsai
+Markus: Saureus validation 100 samples. TB 50%. Ecoli validation starting.
+
+Taxprofiler
+Lili: Prepping release ver 2.0 Taxprofiler (long read support etc) https://github.com/genomic-medicine-sweden/taxprofiler
+
+Meta-val
+Lili: Currently working on. Collecting dataset for mock development downstream.
+
+Meta-vis
+Isak: Dev Back-end done. Setting up frontend in React.
+
+GMS 16S
+Adding versioning
+
+Covid
+Stable. 
+Lili: Added keepalive function 
+
+PLP3.2, AMR Metagenomics
+Ida: Still presteps. Article scouring, finding data etc.
+
+MIMOSA
+First physical project meeting starting soon. Expecting demo late autumn.
+
+Non-project work
+
+Samuel: Stuck on local IT updates. No current work on JASEN.
+
+Added JASEN installation support block
+
+
+
 # 2024-08-08
 ## Present
 * Gbg: Daniel Schmidt, Erika Tång Hallbäck
