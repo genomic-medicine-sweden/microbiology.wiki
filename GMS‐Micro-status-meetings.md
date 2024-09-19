@@ -21,6 +21,7 @@ Notices
 Present
 
 Active: Isak, Katja, Lili, Dani, Sofia, Leila, Jyo, Ida, Samuel, Mårten
+
 Listeners: Paula, Amaya, Sanna, Olivia, Katharina
 
 Project Updates
