@@ -1,4 +1,58 @@
-#20XX-XX-XX
+# 20XX-XX-XX
+Present
+Active: Isak, Halfdan, Leila, Ryan, Ida, Jyo, Katja, Olivia
+Listeners: Paula, Daniel Schmidt, Dani
+
+Project Updates
+
+JASEN
+Ryan - Progress on Strepto pipeline (A,C,G but generelizable); SKA support (k-mer based SNV analysis)
+TB progress still ongoing.
+Katja - Still developing on nanopore path MRSA. Requests JASEN structure dialogue.
+Halfdan - Installing JASEN + Bonsai on local machine.
+
+Bonsai
+
+Ryan/Lund - Finished TB (almost). SAurueus almost finished. EColi still ongoing.
+Works very well for TB 🥳 
+
+Taxprofiler
+Meta-Val, Taxprofiler validator
+
+N/A
+
+Meta-Vis
+
+N/A
+
+GMS 16s
+
+Multiple sites use/interested in pipeline.
+EMU quite slow (surprisingly).
+No obvious candidate.
+Ida - Validating local EMU pipeline. 
+
+PLP3.2, AMR Metagenomics
+
+Leila+Jyo - First release available soonish (end of year or so).
+
+MIMOSA, Outbreak analysis tool
+
+Olivia - Frontend being developed. Dialogue w Bonsai/Lund. 
+
+COVID
+
+N/A
+
+Notices
+
+NovaSeqX has issues with SPADES. Tends to prudce cut MLST sequences. SKESA works far better.
+Add SKESA as default for JASEN CI.
+
+
+
+-----
+# 2024-09-19
 Present
 Active:
 Listeners:
@@ -15,7 +69,6 @@ MIMOSA, Outbreak analysis tool
 COVID
 
 Notices
------
 
 # 2024-09-05
 Present
