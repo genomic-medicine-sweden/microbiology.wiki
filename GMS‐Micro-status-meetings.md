@@ -27,28 +27,44 @@ JASEN
 Leila - Testing local install
 Katja - Nanopore, dev progressing.
 v 0.9.0 released (https://github.com/genomic-medicine-sweden/jasen/pull/343)
+
 Bonsai
 N/A
+
 Taxprofiler
+
 Leila - Testing local install. Worked flawlessly 👍 
 Lili - V1.2 standing on last PR. Likely release week 37.
 Sofia - Back in buisness again, reviewing PR.
+
 Meta-Val, is a bioinformatics pipeline for post-processing of [nf-core/taxprofiler](https://github.com/nf-core/taxprofiler) results. It verifies the species classified by the nf-core/taxprofiler pipeline using Nanopore and Illumina shotgun metagenomic data.
+
 Lili - Still Prepping seperate bam file for each species. Some samtools formatting issues.
+
 Meta-Vis
+
 Isak - Dev stack is up. Frontend defined. Working on first prototype
+
 GMS 16s
+
 N/A
 Samuel - Likely to start working on it from w38
+
 PLP3.2, AMR Metagenomics
+
 Ida - Created virutal test data. Gonna continue to more realistic data
 Leila+Jyo - First steps of nextflow pipe. Possible showcase end of september?
+
 MIMOSA
+
 Mårten - Frontend still being deved. Trying to integrate Bonsai. Autumn Demo still on track.
+
 COVID
+
 Keepalive PR merged & update, works.
 
 Notices
+
 Frans parental lead until November (Paula might assign a temp replacement for 16s etc)
 Paula sick today
 
