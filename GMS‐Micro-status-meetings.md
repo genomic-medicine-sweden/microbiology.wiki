@@ -17,7 +17,7 @@ COVID
 Notices
 -----
 
-#2024-09-05
+# 2024-09-05
 Present
 Active: Isak, Katja, Lili, Dani, Sofia, Leila, Jyo, Ida, Samuel, Mårten
 Listeners: Paula, Amaya, Sanna, Olivia, Katharina
