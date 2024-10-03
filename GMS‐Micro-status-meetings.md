@@ -1,4 +1,58 @@
-# 20XX-XX-XX
+# 2024-10-03
+
+Present
+Active: Isak, Leila, Markus, Sofia, Olivia, Katharina D, Adam R, Lili A, Jonas, Samuel
+Listeners: Dani, Mårten
+
+Project Updates
+
+JASEN
+Katja - Bit of a break, starting up again. Investigating tool support for Nanopore. Requesting git related support. 
+Markus - Same work as mentioned as previous instance.
+Ryan - Finishing strepto. May be able to assist in NP MRSA dev.
+
+
+Bonsai
+
+Markus - Misc polishing, bug resolving etc.
+
+Taxprofiler
+
+Lili/Sofia - Version 1.2. flagged to be released _today._
+
+Meta-Val, Taxprofiler validator
+
+Lili - Updates to assembly, decontamination and consensus steps for improved usability. Also improved readme.
+
+Meta-Vis
+
+Isak - Ongoing. First pages coming up.
+
+GMS 16s
+
+Katharina, Örebro - Will start working on it. Requesting nextflow support
+
+PLP3.2, AMR Metagenomics
+
+Leila - See previous note; First release available soonish (end of year or so).
+
+MIMOSA, Outbreak analysis tool
+
+Olivia - Frontend being developed. Data is now accessible for development.
+
+COVID
+
+N/A
+
+Notices
+
+pubMLST may be able to handle missing alleles. Interesting.
+Samuel interested in 16s. But has internal structure delays.
+Adam R working under Umeå
+Adam R looking into nfcores MAG pipe
+Leila taking over from Jyo as primary contact for his related issues.
+
+# 2024-09-19
 Present
 Active: Isak, Halfdan, Leila, Ryan, Ida, Jyo, Katja, Olivia
 Listeners: Paula, Daniel Schmidt, Dani
