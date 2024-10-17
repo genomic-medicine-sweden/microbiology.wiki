@@ -1,3 +1,52 @@
+Present Active: Isak, Leila, Markus, Jonas, Ryan; Katja, Amaya, Sofia, Halfdan, Lili, Olivia, Mårten, Ida, Katharina D
+Listening: Mårten, Amaya, Ida
+
+Project Updates
+
+JASEN 
+Katja - Bit of a break, starting up again. Investigating tool support for Nanopore. Requesting git related support. 
+Ryan - See previous entry. + PRP and automation for local infrastructure
+
+Bonsai
+
+Markus - Doing a practical setup of Bonsai w/ Jasen and other software (E2E)
+
+Taxprofiler
+
+Sofia - Looking into LR Classifiers goal 
+Lili + Sofia - Looking into general nextflow pipeline merging strats
+Lili - Updating taxprofiler templates
+
+Meta-Val, Taxprofiler validator
+
+Lili - Updating metaval templates
+
+Meta-Vis
+
+Isak - Working on updating mock data, API calls; to support frontend. 
+
+GMS 16s
+
+Katharina, Örebro - See previous note.
+
+PLP3.2, AMR Metagenomics (Meta AMR)
+
+Leila - nf-core. Private code.
+
+MIMOSA, Outbreak analysis tool
+
+Olivia - Finalising code for Demo.
+Halfdan - Idea for hierarchal clustering prior to running MIMOSA
+
+COVID
+
+Isak - Looking into DH financing.
+
+Notices
+
+Extended time window til Q2 2025 for certain projects
+
+
 # 2024-10-03
 
 Present
