@@ -1,3 +1,6 @@
+# 2024-10-17
+
+
 Present Active: Isak, Leila, Markus, Jonas, Ryan; Katja, Amaya, Sofia, Halfdan, Lili, Olivia, Mårten, Ida, Katharina D
 Listening: Mårten, Amaya, Ida
 
