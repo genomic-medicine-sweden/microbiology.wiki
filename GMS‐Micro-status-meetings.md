@@ -1,3 +1,49 @@
+# 2024-10-31
+
+
+Present Active: Leila, Samuel, Olivia, Markus, Katharina D, Katja
+
+Project Updates
+
+JASEN 
+
+Katja - working on local implementation, how and which results should be reported back to LIS; planning to add sccmec and spa typing
+Markus - new release with Streptococcus, adding downsampling option and option for removing human reads; planning to run TB in production later in november
+Samuel - focusing on 16S, sugesting to include a trimming option
+
+Bonsai
+
+Markus - bug fixes, adding public test dataset, so it is easier to install and try out a demo version
+
+Taxprofiler
+
+Meta-Val, Taxprofiler validator
+
+Meta-Vis
+
+GMS 16s
+Samuel - adding GitHub actions, trying to find a good test data as running the test run has failed, suggested to find a better name for the pipeline as it is too general
+Katharina, Örebro - adding changes to be able to run it on short reads, planning visualisation of results.
+
+PLP3.2, AMR Metagenomics (Meta AMR)
+
+Leila - working on the assembly part; currently pipeline does not include binning, it might be added at a later stage
+
+MIMOSA, Outbreak analysis tool
+
+Olivia - code for Demo went public, local front end fixes, decide on a threshold when to isolates are similar
+
+COVID
+
+
+Notices
+
+Discussing how and what different nodes report back to the lab.
+Lund - differently for different bacteria. Lab technicians check quality of the sequencing data for MRSA, for TB bioinformaticians will be more involved to make sure there are no false positives variants. For MRSA basic stats like sequencing depth and completness (nr of cgMLST loci) is reported. Results are given to the lab, but not directly imported to LIS.
+Stockholm - basic rules for QC
+Umeå - planning to import chosen results to LIS, where doctors and vårdhygien can access them; not sure who should be responsible for QC check
+
+
 # 2024-10-17
 
 
