@@ -1,5 +1,60 @@
-# 2024-10-31
+# 2024-11-14
 
+Present Active: Amaya, Lili, Katja Samuel, Leila, Halfdan, Mårten, Jonas, Olivia, Ida, Sofia
+Listening: Paula, Daniel Jaen,
+Project Updates
+
+JASEN 
+
+Jonas(Skåne) - See last update
+
+Bonsai
+
+Jonas(Skåne) - See last update, focus on SNP free typing
+
+Taxprofiler
+
+Sofia - Been busy. Evaluating new classifier. 
+
+Meta-Val, Taxprofiler validator
+
+Lili - PR on Consensus calling
+
+Meta-Vis
+
+Isak,Erik,Moe - Still frontend dev. API setup.
+
+GMS 16s
+Olivia - Added short read support. Still needs to go public.
+Samuel - Finished adding CI
+
+PLP3.2, AMR Metagenomics (Meta AMR)
+
+Leila - Assembly and 2 AMR detectors work. Works on both reads and assembly start. Still needs a lot of tools to be added.
+
+MIMOSA, Outbreak analysis tool
+
+Olivia - On hold for now to prioritise 16S
+Halfdan+Jenny - Testing algorithms for identifying outbreaks
+
+COVID
+Isak - Dockerhub
+
+Notices
+
+Katja - Busy
+GMS-workshop input? 
+* Validation of 16S Pipeline. 
+* Micro, hands on time vs fast response time. Many many small pipelines. Advantage in collaboration?
+
+* Presentation meeting round.
+
+Taxprofiler is now in production in Sthlm!
+16s has been evaluated w community samples. Ida has compared it with the relevant nf-core pipeline. Örebro/Frans has validated w 1928 Diagnostics.
+Frans will return at 50% in Dec.
+microSALT (local Sthlm) has been updated and feels stable!
+
+# 2024-10-31
 
 Present Active: Leila, Samuel, Olivia, Markus, Katharina D, Katja
 
@@ -38,6 +93,7 @@ COVID
 
 Notices
 
+We are in AP2-micro
 Discussing how and what different nodes report back to the lab.
 Lund - differently for different bacteria. Lab technicians check quality of the sequencing data for MRSA, for TB bioinformaticians will be more involved to make sure there are no false positives variants. For MRSA basic stats like sequencing depth and completness (nr of cgMLST loci) is reported. Results are given to the lab, but not directly imported to LIS.
 Stockholm - basic rules for QC
