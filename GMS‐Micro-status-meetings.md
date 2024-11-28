@@ -26,7 +26,7 @@ Added Sofia to group.
 Sofia + Samuel discussing development plan. Samuel adding NF-core template to pipeline. Sofia adding nf-tests.
 Attempting to merge krona diagrams into one big one per project.
 Frans returning from beginning of December.
-Katarina - Starting up work w R code and code contributing in general. Working on PhiloSeq.
+Katarina - Starting up work w R code and code contributing in general. Working on PhyloSeq.
 
 PLP3.2, AMR Metagenomics (Meta AMR)
 
