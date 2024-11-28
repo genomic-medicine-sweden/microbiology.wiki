@@ -1,3 +1,53 @@
+# 2024-11-28
+Active: Markus, Leika, Olivia, Lili, Sofia, Samuel, Katja Jonas B, Halfdan, Ida
+Listening in: Mårten, Daniel Jaen,
+
+Project Updates
+
+JASEN - 
+Katja - Added 2 ONT tools. One for SPAtyper. One for SCCMec.
+
+Bonsai -
+Markus/Skåne - Still working on the "SNPCalling".
+
+Taxprofiler -
+Sofia - New classifier (ONT) half done. Other half is being worked on.
+Lili - Patch today for templates, KrakenUnique and Nonpareil
+
+Meta-Val, Taxprofiler validator
+Lili - Still on PR for Consensus calling. Keeps updating.
+
+Meta-Vis
+
+GBG - Added Vilma to group. Improving mock data, adding API.
+
+GMS 16s
+Added Sofia to group. 
+Sofia + Samuel discussing development plan. Samuel adding NF-core template to pipeline. Sofia adding nf-tests.
+Attempting to merge krona diagrams into one big one per project.
+Frans returning from beginning of December.
+Katarina - Starting up work w R code and code contributing in general. Working on PhiloSeq.
+
+PLP3.2, AMR Metagenomics (Meta AMR)
+
+Leila - Assembly and 2 AMR detectors work. Works on both reads and assembly start. Still needs a lot of tools to be added.
+
+MIMOSA, Outbreak analysis tool
+
+Olivia - On hold for now to prioritise 16S
+Halfdan - Investigating usability of ReportTree
+
+COVID
+
+
+Notices
+
+Investigating using viralrecon instead of gms-artic
+Presentation round start
+Workshop
+16s - Running samples w lots of reads tend to lose positive control results. Weird.
+
+
 # 2024-11-14
 
 Present Active: Amaya, Lili, Katja Samuel, Leila, Halfdan, Mårten, Jonas, Olivia, Ida, Sofia
