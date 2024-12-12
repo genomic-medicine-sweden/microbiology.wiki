@@ -1,3 +1,46 @@
+# 2024-12-12
+Active: Halfdan, Lili, Tomas, Samuel, Leila, Olivia, Ida, Mårten, Ryan, Katja
+Listening in: Daniel S
+
+Project Updates
+
+JASEN - 
+Marcus & Jonas - streptococcus - looking at subspecies classification with Kraken
+
+Bonsai -
+
+Taxprofiler -
+Sofia - working on ONT classifier
+Lili - working on mOTUs for long reads, updating templates due to new nf-core template change
+
+Meta-Val, Taxprofiler validator
+Lili - PR approved, merging soon, adding blast to the pipeline
+
+Meta-Vis
+
+GBG - 
+
+GMS 16s
+had coordination meeting
+Sth - nf-core organisation, adding automation, checks
+Ryan - adding html report which will point to all htmls that Emu creates, optimisation for local cluster, maybe implementing jinja (template software in python)
+
+PLP3.2, AMR Metagenomics (Meta AMR)
+Leila - meta AMR works, adding plasmid finder, making it public after that, plan to make it nf-core pipeline
+
+MIMOSA, Outbreak analysis tool
+Olivia - testing tools
+Halfdan - testing ReporTree, it produces expected clusters
+
+COVID
+
+Lili is testing viralrecon, joined development team
+
+Notices
+Samuel - cut down the time to run 16S pipeline with filtering species list with Kraken
+Ida - has anyone started to work on ITS sequencing? Lund is interested, but no resources atm, Sth is also planning to take home this analysis in the future, Uppsala is planning to look into it after Christmas
+
+
 # 2024-11-28
 Active: Markus, Leika, Olivia, Lili, Sofia, Samuel, Katja Jonas B, Halfdan, Ida
 Listening in: Mårten, Daniel Jaen,
