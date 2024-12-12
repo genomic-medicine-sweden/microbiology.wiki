@@ -1,11 +1,12 @@
 # 2024-12-12
+
 Active: Halfdan, Lili, Tomas, Samuel, Leila, Olivia, Ida, Mårten, Ryan, Katja
 Listening in: Daniel S
 
 Project Updates
 
 JASEN - 
-Marcus & Jonas - streptococcus - looking at subspecies classification with Kraken
+Marcus & Jonas - looking at subspecies classification with Kraken for Streptococcus
 
 Bonsai -
 
@@ -42,7 +43,8 @@ Ida - has anyone started to work on ITS sequencing? Lund is interested, but no r
 
 
 # 2024-11-28
-Active: Markus, Leika, Olivia, Lili, Sofia, Samuel, Katja Jonas B, Halfdan, Ida
+
+Active: Markus, Leila, Olivia, Lili, Sofia, Samuel, Katja, Jonas B, Halfdan, Ida
 Listening in: Mårten, Daniel Jaen,
 
 Project Updates
