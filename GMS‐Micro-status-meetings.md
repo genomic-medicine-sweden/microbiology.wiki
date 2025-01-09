@@ -1,3 +1,43 @@
+# 2025-01-09
+
+Active: Leila, Isak, Ida, Samuel, Jonas, Sofia, Olivia, Lili, Ryan
+Listening: Mårten, Katharina
+
+
+Project Updates
+
+JASEN - 
+Ryan & C:O - Working on releasing 1.0. Final validations of on-site organisms. Added some tidbits for Bonsai support.
+Isak - Updated installation procedure, added NGP support tidbits
+
+Bonsai -
+Ryan & C:O - Additional support for small things like NG50 and such. Set up Selenium support for accelerated testing. 
+
+Taxprofiler -
+Lili - New patch release coming latest next week (:o). Template updates, centrifuge related update.
+New MSc student will work on ONT classifiers (Sthlm). 
+
+Meta-Val, Taxprofiler validator
+Lili - Documentation is being updated. Now called Metaval. Hiatus 9-Jan until 1-Mar
+
+Meta-Vis
+Isak - Pending approval of new metadata. (2 weeks)
+
+GMS 16s
+Frans is back (50%)
+Request for confidence in results has come up.
+
+PLP3.2, AMR Metagenomics (Meta AMR)
+Leila - All planned tools are in. Verifing results. First release within February.
+
+MIMOSA, Outbreak analysis tool
+Olivia - Still testing tools for clusters. Working on visualising in the frontend. Similar progress.
+
+COVID - N/A
+
+Notices
+Viralrecon has picked up on development again.
+
 # 2024-12-12
 
 Active: Halfdan, Lili, Tomas, Samuel, Leila, Olivia, Ida, Mårten, Ryan, Katja
@@ -6,6 +46,7 @@ Listening in: Daniel S
 Project Updates
 
 JASEN - 
+
 Marcus & Jonas - looking at subspecies classification with Kraken for Streptococcus
 
 Bonsai -
@@ -40,7 +81,6 @@ Lili is testing viralrecon, joined development team
 Notices
 Samuel - cut down the time to run 16S pipeline with filtering species list with Kraken
 Ida - has anyone started to work on ITS sequencing? Lund is interested, but no resources atm, Sth is also planning to take home this analysis in the future, Uppsala is planning to look into it after Christmas
-
 
 # 2024-11-28
 
