@@ -1,3 +1,44 @@
+# 2025-01-23
+Active: Leila, Ida, Markus, Katja, Samuel, Olivia, Ryan, Sofia, Mårten
+Listening: Daniel, Katharina
+
+
+Project Updates
+
+JASEN - 
+Ryan & C:O - new way of reporting results, yaml instead of json, yaml will just point to the paths (similar to Scout)
+Katja - added sccmec module to S. aureus track, in the process of adding spaTyper, help with specifying which modules should be run for which sequencing platform
+
+Bonsai - 
+Ryan & C:O - minor bug fixes
+
+Taxprofiler - 
+Sofia - testing new classifier
+
+Meta-Val, Taxprofiler validator 
+Lili - only BLAST step left to work on
+
+Meta-Vis 
+
+GMS 16s - 
+Samuel - meeting notes available in 16S Slack channel, discussed what to include in the first release, creating list of issues
+
+PLP3.2, AMR Metagenomics (Meta AMR) 
+Leila - got new data from hospital, close to be finished
+
+MIMOSA, Outbreak analysis tool 
+Olivia - how to collect data from Bonsai, checking output, feedback from clinicians
+
+COVID - N/A
+
+Viralrecon
+
+Notices 
+
+Could we have meetings in the morning as Frans is working only first half of the day?
+Leila could present her work on one of the coming thursday meetings
+
+
 # 2025-01-09
 
 Active: Leila, Isak, Ida, Samuel, Jonas, Sofia, Olivia, Lili, Ryan
