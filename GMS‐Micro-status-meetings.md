@@ -1,3 +1,51 @@
+# 2025-02-06
+Active: Leila, Katja, Sofia, Ida Jonas, Katharina
+Listening: Mårten, Subazini
+
+Notices 
+
+Move meeting to first half
+GMS meet followup
+Lecture series - Leila 20/2 (MetaAMR), Samuel 6/3 (rebasing git)
+GMS 16S Status news to be posted on GMS homepage.
+21–23 May 2025 Conference (https://coursesandconferences.wellcomeconnectingscience.org/event/applied-bioinformatics-public-health-microbiology-20250521/)
+
+
+Project Updates
+
+JASEN - 
+Katja - SpaTyper in PR state. New settings for resFinder for LR. miniMap plans in progress.
+Ryan & C:O - Misc development
+
+Configs should probably be moved out to seperate instance.
+
+Bonsai - 
+Marcus on another project for a few weeks. Similar to previous weeks.
+
+Taxprofiler - 
+Sofia - Adding silph (Nanopore), new face getting involved in project
+
+
+Meta-Val, Taxprofiler validator 
+Lili is on holiday.
+
+Meta-Vis -
+No progress rn. 
+
+GMS 16s - 
+Olivia - SR (Illumina) supported. EMU DB resynced to latest release. 
+Samuel - Still looking into nf-core template
+
+PLP3.2, AMR Metagenomics (Meta AMR) 
+Leila - got new data from hospital, close to be finished. Validated w hospital data. Looks good so far. Requires additional validation
+
+MIMOSA, Outbreak analysis tool 
+Olivia is on holiday. 
+
+COVID - N/A / Viralrecon
+
+
+
 # 2025-01-23
 Active: Leila, Ida, Markus, Katja, Samuel, Olivia, Ryan, Sofia, Mårten
 Listening: Daniel, Katharina
