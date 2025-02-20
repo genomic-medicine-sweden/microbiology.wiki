@@ -1,3 +1,50 @@
+# 2025-02-20 Validation of bioinformatic pipelines
+
+Present:
+
+
+----------------------------------
+
+# 2025-02-20
+
+Active: Leila, Katja, Samuel, Ryan
+Listening: Paula, Daniel Jaen-Luchoro, Gustafsson Jenny, Ida, Olivia, Katharina
+
+Notices 
+
+- Leila has presented MetaAMR tool
+- Discussing if there is an interest of having short static reports to give it to healthcare personnel. What is the simplest way to do this, could it be standardised in some way? Probably python and jinja would be a suitable option.
+
+Article about MIMOSA published on GMS News
+
+Project Updates
+
+JASEN - 
+Katja - Updated Medaka and activated model for bacteria, merged SpaTyper and changed settings for resFinder for LR. Working on adding minimap for initial qc of reads and alignment.
+Ryan & C:O - added Hostile to work offline, changed activation of some modules based on sequencing technology, but this introduced a bug in PRP. Will be fixed for v 1.1.0. Waiting for last review to release 1.0.0.
+
+Bonsai - 
+
+Taxprofiler - 
+Sofia - vacations
+
+Meta-Val, Taxprofiler validator 
+
+Meta-Vis -
+
+GMS 16s - 
+Samuel - coordinating merges with Mårten as this will introduce bigger changes
+
+PLP3.2, AMR Metagenomics (Meta AMR) 
+Leila - Pipeline finished. Tested AMR analysis with true samples, have to get samples with plasmids. Requires additional validation. Output is in form of multiple files, tsv files and reports outputed from e.g. tools for AMR detection, multiqc reports.
+
+MIMOSA, Outbreak analysis tool 
+Olivia just came from holidays.
+
+COVID - N/A / Viralrecon
+
+
+ 
 # 2025-02-06
 Active: Leila, Katja, Sofia, Ida Jonas, Katharina
 Listening: Mårten, Subazini
