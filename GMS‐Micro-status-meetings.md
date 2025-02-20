@@ -1,6 +1,34 @@
-# 2025-02-20 Validation of bioinformatic pipelines
+# 2025-02-20 Validation
 
-Present:
+Aim: How should one approach validation of a bioinformatic pipeline? Is there anything that can be set as a guideline/standard for doing this?
+
+Present: Katja, Leila, Ryan, Amaya, Paula, Jenny Gustafsson, Katharina, Daniel Jean-Luchoro, Samuel, Markus
+
+One should get equal or better results than with previous method, explore every difference carefully to find a reason for it. When number of samples is big, then it is hard to go through manually, create scripts for this purpose and search for outliers.
+
+When there are no previous results to compare new method to, then collaborate with a lab to create such a collection of samples for the purpose of (sequencing and) validation.
+
+To check if the method (pipeline) is working, it is enough to use a publicly available dataset. 
+
+Most of the tools that we are using in our pipelines are published, peer reviewed and extensively tested before by others. It seems more important to show that we get expected results than to validate every tool in the pipeline separately. After showing that the pipeline does what it is expected to do (with publicly available data), we should be able to validate pipeline with reasonable amount of samples prepared in local laboratory to confirm that the whole workflow is working, but does not need to be extensive. What is a reasonable number for this? 20-50 samples? One could also use samples from collections, results from such validation could be also shared as it is public data.
+
+A dataset that could be used for validation is also GMS MRSA dataset of 20 samples that were sequenced in different sites and with different sequencing technologies. Additional 23 MRSA samples will be collected for AMR project.
+
+When to repeat validation?
+Assess if software needs to be updated (security patches, new functionality) and update and validate one by one. 
+Re-validate a part of the pipeline that was updated.
+
+What are reasonable minimum QC thresholds looking at quality of the sequencing reads, alignment to the reference genome and assembled genome? Collect practices from different sites and create guidelines.
+ - coverage: agreeing that 50x should be sufficient, but one could aim to sequence to 100x
+ - at least 90% of genome 10x cov for MLST
+Flag a sample not reaching min criteria for quality, but investigate it nonetheless to learn what it means.
+
+Suggestions for a good dataset for simulating outbreak are welcome.
+
+Is variation that some tools can introduce big enough to affect end-results?
+Variation in the length of genome assembly with Flye and Medaka (r9 chemistry) was observed, but it did not affect end-results.
+
+Document validation, do a risk assesment
 
 
 ----------------------------------
