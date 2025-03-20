@@ -1,3 +1,65 @@
+# 2025-03-20
+
+Active: Isak, Markus, Lili, Frans, Sofia, Ida, Samuel, Jonas, Katja, Olivia, Ryan
+Listening in: Mårten
+
+
+Project Updates
+
+JASEN - 
+Ryan - Version 1.0 released! (In addition to everything else: Pyogenes updates, bumped container versions)
+Still dev on Hostile.
+Evaluating using Gambit (for general streptoc.)
+Katja - Ongoing LR work via minimap and samtools. Discussion point up as draft. Freebayes still up in the air. Most inventoried.
+Approved Suggestion: Stub-run on each PR. Do a full CI on each tagged release
+Samuel - Evaluating adding multiQC support. Evaluating adding stockholms 4 species. (VRE, Baumanii & Aerigonosa)
+
+Bonsai - 
+Markus - Stable. Polishing. Dynamically resolves broken links, etc.
+
+Taxprofiler - 
+Sofia - New patch release w/ bugfixes. Adding classifier (Sill?)
+
+Meta-Val, Taxprofiler validator 
+Lili - Adding BLAST to pipeline
+
+Meta-Vis -
+Isak - No new updates.
+
+GMS 16s - 
+Ryan - Added SeqTK support for downsampling. Added results aggregator. Improved module importing a lot.
+Markus - FastQpass now dynamically produces sample names
+Samuel - NF-core templating ongoing. going well.
+Frans - Back to review and organise gms_16s. New name - TACO! 
+Katarina - Phyloseq mod in dev.
+Ida - Reviewing database to add additional species support.
+Sofia - Added minimal test
+Olivia - Added SR workflow
+
+
+
+PLP3.2, AMR Metagenomics (Meta AMR) 
+Leila - Not present.
+
+MIMOSA, Outbreak analysis tool 
+Olivia - Cluster identification updates. Tested by linköping.
+
+COVID - N/A / Viralrecon
+Lili - Will look into replacing w viralrecon in September
+Sofia - Sarai (viralrecon) will join stockholms group for 3 months.
+
+Notices 
+
+- HIV (drug) resistance pipeline GBG/STHLM. Early stage looking for more participants. 
+- CI for JASEN should be updated. Might need a bigger billing plan
+- Lecture series; Moving Samuel presentation to next biweekly
+- NGP-access: Dev build accessible to Pipeline leads/ Heavily involved.
+- Slack: Gradually moving to GMS
+- 16s: Really uneven sample distribution causing some really barcode demultiplexing obfuscation for 16s based analysis (minnow etc).
+- Abstract deadline for Applied Bioinformatics & Public Health Microbiology next week
+
+---
+
 # 2025-02-20 Validation
 
 Aim: How should one approach validation of a bioinformatic pipeline? Is there anything that can be set as a guideline/standard for doing this?
