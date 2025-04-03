@@ -1,3 +1,53 @@
+# 2025-04-03
+
+Active: Isak, Katja, Leila, Lili, Samuel, Sofia, Markus, Olivia, Ryan
+Listening in: Mårten
+
+
+Project Updates
+
+JASEN - Katja: ONT Minimap, Samtools. Platform decided on config level.
+Ryan: #421 Restructured all code using sub-workflows to reduce code redundancy. Move configs into config repo asap.
+TBD: Other variantcaller, add ONT virulencefinder option and new version, add tools to PRP, Validation.
+
+Bonsai - 
+Markus - Stable. Polishing. Improved profile support.
+TBD: Custom metadata visualisation support (region etc).
+
+Taxprofiler - 
+Sofia - Sylph (classifier) in PR
+Report from nf-core hackathon: More work done to add additional classifiers. Expected release Q2 2025
+
+Meta-Val, Taxprofiler validator 
+Lili - Still adding BLAST support.
+
+Meta-Vis -
+Isak - On hold
+TBD: Add Metaval results to visualisation.
+
+GMS 16s (Taco) - 
+Samuel & C:/O - NF-core templating (almost) done! 🥳  . Name change done in conjunction w version update.
+Frans - Adding Taco to NGP
+
+PLP3.2, AMR Metagenomics (Meta AMR) 
+Leila - First release done 🥳 . Documentation is being revised. Still invite only, TBD.
+
+MIMOSA, Outbreak analysis tool 
+Olivia - Awaiting testing by linköping
+
+COVID - N/A / Viralrecon
+- Thoughts about adding more HIV support 
+Participating Lili, Emilio (GBG), Samuel
+
+Notices 
+
+- CI for JASEN should be updated. Might need a bigger billing plan
+- Bonsai prevalence - Lund, Örebro
+- Requested NGP Bonsai Demo.
+- pubMLST changed name of E.Coli to E.Species
+- Örebro is recruiting bioinformaticians
+- FOHM reports cgMLST. Could probably be from SeqSphere.
+
 # 2025-03-20
 
 Active: Isak, Markus, Lili, Frans, Sofia, Ida, Samuel, Jonas, Katja, Olivia, Ryan
