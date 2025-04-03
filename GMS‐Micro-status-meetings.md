@@ -18,7 +18,7 @@ Bonsai -
 Markus - Stable. Polishing. Dynamically resolves broken links, etc.
 
 Taxprofiler - 
-Sofia - New patch release w/ bugfixes. Adding classifier (Sill?)
+Sofia - New patch release w/ bugfixes. Adding classifier (Sylph)
 
 Meta-Val, Taxprofiler validator 
 Lili - Adding BLAST to pipeline
