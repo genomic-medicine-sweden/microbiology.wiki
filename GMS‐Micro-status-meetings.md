@@ -1,3 +1,54 @@
+# 2025-04-17
+
+Active: Katja, Leila, Lili, Jonas, Sofia, Ida, Markus, Samuel, Katharina, Ryan
+Listening in: Daniel
+
+
+Project Updates
+
+JASEN - Katja: spatyper added to prp to include results in final json file
+Ryan's PR waiting for a review
+
+Bonsai - 
+Markus - /
+
+Taxprofiler - 
+Sofia - Sylph in dev branch; split multiqc reports for SR and LR
+
+Meta-Val, Taxprofiler validator 
+Lili - Still adding BLAST support.
+
+Meta-Vis -
+Isak not present
+
+GMS 16s (Taco) - 
+Sofia - updating verions
+Ida - building a new updated db as the one from Emu is old and hasn't been updated for some time
+
+Q: Is it best to include (in the repo) a db or only the code for updating the databse? More info:
+https://github.com/treangenlab/emu/issues/15
+
+Suggested solution: It would be better to host it somewhere else, not in git repo. Ida will get back with information about location of the db so others can test it.
+
+PLP3.2, AMR Metagenomics (Meta AMR) 
+Leila - Improving report, adding option to filter report by species of interest, in testing phase
+
+MIMOSA, Outbreak analysis tool 
+Örebrö absent
+
+COVID - N/A / Viralrecon
+Lili - still testing HIV drug resistance pipeline, plans to incorporate it
+
+Notices
+
+Sofia: pangolin docker build is failing; only Stockholm using GMS-artic
+Samuel: will again focus on Jasen, adding workflows for species that are prioritised from their site
+
+Tips on conferences:
+- Microbial typing: https://www.escmid.org/congress-events/immem-xiv/
+- Dynamics and evolution of human viruses:  https://dynamicsevolution.org/event/5/page/15-agenda
+
+----------------------------
 # 2025-04-03
 
 Active: Isak, Katja, Leila, Lili, Samuel, Sofia, Markus, Olivia, Ryan
