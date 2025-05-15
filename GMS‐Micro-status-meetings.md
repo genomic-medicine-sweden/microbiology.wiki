@@ -1,3 +1,48 @@
+# 2025-05-15
+Active: Isak, Leila, Markus, Samuel, Katja, Lili, Jonas, Olivia, Ida, Sofia, Mårten, Anna
+Listening: Emilio, Paula
+
+Project Updates
+
+JASEN - Katja: sccmec to prp, almost done. ONT possibly done before end of Q2. Prp needs QC of raw reads & support virulence finder.
+
+Bonsai - Markus - Add metadata to samples. 
+
+Taxprofiler - Sofia - Split multiqc reports for SR and LR & bug resolve. Interest in NGP.
+
+Meta-Val, Taxprofiler validator Lili - Blastn done. Adding blastx.
+
+Meta-Vis - On hold.
+
+GMS 16s (Taco) - Samuel: Adding nf-core template (init).
+Katarina - PhyloSeq merged into dev (standardized formatting for R)
+Ida - New database is upcoming soon.
+New release within the next 4 weeks.
+
+PLP3.2, AMR Metagenomics (Meta AMR) 
+Leila - Added specific species targetting.
+Ida + Mårten + Olivia will test, install & review.
+
+MIMOSA, Outbreak analysis tool 
+Halfdan - Testing installation
+
+COVID - N/A / Viralrecon 
+Lili - still testing HIV drug resistance pipeline, plans to incorporate it
+Emilio - Adding offline support.
+
+Notices
+
+Sthlm - Anna, new bioinfo, doing some JASEN/Viralrecon work.
+Dockerhub fix
+Github
+Bonsai - Booking followup meet regarding HCI + Bonsai.
+MIMOSA - Booking followup meet regarding HCI + MIMOSA.
+Taxprofiler - Booking followup meet (Sofia+Lili)
+NGP workshop.
+
+---
+
+
 # 2025-04-17
 
 Active: Katja, Leila, Lili, Jonas, Sofia, Ida, Markus, Samuel, Katharina, Ryan
