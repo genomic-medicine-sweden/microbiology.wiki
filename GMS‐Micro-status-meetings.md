@@ -1,22 +1,23 @@
 # 2025-06-12
 
 Active: Leila, Ryan, Samuel, Katja, Lili, Jonas, Ida, Sofia, Mårten, Anna, Markus
+
 Listening: /
 
 Project Updates
 
-JASEN 
+JASEN - 
 Katja: updating code to run newer version of Virulencefinder, troubles with installation
 Ryan: fixed container issue that should solve installation problems, submodule update, soon new release 1.1
 Samuel: will start again to work on Jasen in a few weeks; will evaluate TB pipeline (student Mohammad); created a static report from Jasen, pdf similar to output from microSALT
 
 Discussion around adding MultiQC to Jasen output, opinions are divided
 
-Bonsai 
+Bonsai - 
 Markus: new release coming - few display things, fixing bugs
 Katja: working on changed output from Virulencefinder
 
-Taxprofiler 
+Taxprofiler - 
 Sofia: adding Metacache; hackathon about matching the latest nf-core template and tests; collecting info from all the nodes about work on metagenomic fill in information here: https://github.com/genomic-medicine-sweden/taxprofiler_guidelines/blob/main/Inventory_taxprofiler.md 
 
 Meta-Val, Taxprofiler validator 
@@ -29,13 +30,13 @@ GMS 16s (Taco) -
 Samuel: delayed release due to technical troubles including handling of samples in samplesheet, editing due to new nf-core template
 Mårten: troubles installing pipeline on NGP, noone else have experience with this
 
-PLP3.2, AMR Metagenomics (Meta AMR) 
+PLP3.2, AMR Metagenomics (Meta AMR) - 
 Leila: collected output in one single report, now it is available for others to test it
 
-MIMOSA, Outbreak analysis tool 
+MIMOSA, Outbreak analysis tool - 
 Mårten: testing it on NGP
 
-COVID - N/A / Viralrecon 
+COVID - N/A / Viralrecon - 
 Anna: updating denovo assembly module to take taxid input, checking if it is possible to create a custom nextclade db for hepatitis delta (not supported now; big diversity may be problematic)
 
 
