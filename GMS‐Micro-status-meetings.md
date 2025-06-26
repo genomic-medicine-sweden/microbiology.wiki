@@ -1,3 +1,41 @@
+# 2025-06-26
+
+Active: Leila, Ryan, Katja, Ida, Anna, Samuel
+
+Listening: /
+
+Project Updates
+
+JASEN - 
+Katja: troubles with installation
+
+Bonsai - 
+Ryan: using javascriptinstead of API, a little faster; bug updates; general streptococcus, because they don't have a ref genome, bonsai-prp cannot handle that
+Katja: working on changed output from Virulencefinder
+
+Taxprofiler - 
+
+Meta-Val, Taxprofiler validator 
+
+Meta-Vis - On hold. 
+
+GMS 16s (Taco) - 
+Samuel: merged the big PR; still has some things before new release: problems with SR, add tests, adapt to new nf-core 
+
+PLP3.2, AMR Metagenomics (Meta AMR) - 
+Leila: waiting for feedback, will make some improvements, but no big changes
+
+MIMOSA, Outbreak analysis tool - 
+
+COVID - N/A / Viralrecon - 
+Anna: WIP
+
+
+Notices
+/
+
+___
+
 # 2025-06-12
 
 Active: Leila, Ryan, Samuel, Katja, Lili, Jonas, Ida, Sofia, Mårten, Anna, Markus
