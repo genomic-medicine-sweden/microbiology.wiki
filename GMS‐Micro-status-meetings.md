@@ -1,3 +1,45 @@
+# 2025-07-09
+
+Active: Anna, Ryan, Katja, Lili, Sofia, Frans, Samuel
+Listening: /
+
+Project Updates
+
+JASEN - 
+Katja: suggested updating Chewbbaca and Virulencefinder, posted PR and issue about it, working on parsing qc for ONT
+When should we update software in the pipeline? Only when it is needed, even if newer version exists, as this means validating every change of the software in every node that is using the software
+
+Bonsai - 
+Ryan: it is not stable after , fixing bugs before taking in new things, fixing clustering
+Katja: working on parsing qc for ONT
+
+Taxprofiler - 
+Sofia: bug for bracken is fixed (regarding qc report), added nf-test, testing melo
+
+Meta-Val, Taxprofiler validator 
+Lili: updated templates, working on adding mapping after blast
+
+Meta-Vis - On hold. 
+
+GMS 16s (Taco) - 
+Frans: installation on NGP, showed results - the waiting time on NGP is longer than locally, but the pipeline is installed and it works
+Samuel: focusing on deployment part, delayed start on Jasen
+Sofia: Name Taco could be problematic, general opinion of the group is that bioinformatics is quite far from political sphere, but we could discuss it with Paula and others if they feel it could be problematic and possibly change the name to Tacos (append "s" at the end)
+
+PLP3.2, AMR Metagenomics (Meta AMR) - 
+
+MIMOSA, Outbreak analysis tool - 
+
+COVID - N/A / Viralrecon - 
+Anna: updating blast module, WIP
+
+
+Notices
+Sofia: gms-artic is failing to push to dockerhub; suggested to check credentials as it works for others
+
+___
+
+
 # 2025-06-26
 
 Active: Leila, Ryan, Katja, Ida, Anna, Samuel
