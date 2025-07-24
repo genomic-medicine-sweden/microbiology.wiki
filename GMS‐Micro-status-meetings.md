@@ -1,3 +1,36 @@
+# 2025-07-24
+
+Active: Lili, Ryan, Samuel
+Listening: /
+
+Project Updates
+
+JASEN:
+- N/A
+
+Bonsai:
+- Ryan: Been working on bugfixing. Soon ready for a new release.
+
+16S
+- Samuel: Working adding tests, first for paired end short read data, and also for the main parameter combinations. Lili and Ryan can review.
+
+Taxprofiler:
+- N/A
+
+Metaval:
+- Lili is adding nf-test to all test configurations, using snapshots etc. Almost there.
+- Trying to pull genomes in beforehand. Will use `ncbi-genome-download`. Need to create a lookup index for: Genome assembly accession ID -> Sequence accession ID.
+
+Meta-Vis:
+- N/A
+
+GMS-ARTIC:
+- There has been some questions about how to solve automatic update of Pangolin version now that it seem one can not specify `:latest` in Dockerhub anymore(?). We need to bring it up with Sofia is back though as she reportedly had found some solution or workaround to this.
+
+Notices:
+- N/A
+
+
 # 2025-07-09
 
 Active: Anna, Ryan, Katja, Lili, Sofia, Frans, Samuel
