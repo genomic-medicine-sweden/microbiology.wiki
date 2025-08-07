@@ -1,3 +1,40 @@
+# 2025-08-07
+
+Active: Frans, Anna, Lili
+Listening: Katja, Paula, Mårten, Olivia, Daniel, Leila
+
+Project Updates
+
+JASEN:
+- N/A
+
+Bonsai:
+- N/A
+
+16S
+- Frans: created and showed plots for easier interpretation of results from Emu, added function for downsampling of data, updated help page, planning to do more tests. Plots Reads vs Taxid (likelihood that assignment is correct), suggestion to substitute Taxid with species name; plot of abundance of different taxa for checking potential contaminants
+- Samuel: has fixed help page, was focusing on nf-tests and linting
+
+Taxprofiler:
+- Lili: bug in KrakenUniq
+
+Metaval:
+-Lili: working on fetching the genome, blast. It will be ready for first release after adding report function.
+
+Meta-Vis:
+- N/A
+
+GMS-ARTIC:
+- N/A
+
+ViralRecon:
+- Anna: finished blastn module update for nf-core, though it is unsure if it will be included in nf-core as it is not testable within nf-core frames due to dependancy on other things needed to perform the test.
+
+Notices:
+Paula is wondering about a status of AMR and long-read track in Jasen. Olivia tested AMR, it works well for them. Katja summarised work on Jasen: open issues about updating Chewbbaca and Virulencefinder, missing parsing for qc in prp.
+
+___
+
 # 2025-07-24
 
 Active: Lili, Ryan, Samuel
