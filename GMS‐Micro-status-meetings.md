@@ -1,3 +1,50 @@
+# 2025-09-21
+
+Active: Leila, Markus, Subazini, Ryan, Isak, Katja, Jonas, Ida
+
+Project Updates
+
+JASEN:
+- chewbacca having issues with old schemas, halts e.coli. progress.
+- MRSA LR track qc metrics being investigated, some suggestions on updates.
+- Current version 1.1.2
+- Investigating JASEN resource usage on NGP.
+- Klebsiella status?
+
+
+Bonsai:
+- Different database structure
+- Fine grained access rights no development, not necessary due to research project.
+- Adapter layer for external
+- Current version 2.0.0
+
+16S
+- Trying to get it up on NGP. Some issues with integration. Some things remaining. 
+Current version 0.3.1
+
+Taxprofiler:
+- Some issues with running latest release.
+
+Metaval:
+- N/A
+
+Meta-Vis:
+- N/A
+
+GMS-ARTIC:
+- N/A
+
+ViralRecon:
+- N/A
+
+Meta-AMR:
+Leila - First internal release version in June!! 🥳  Örebro and Uppsala have started testing using. 
+
+Notices:
+
+GH; DH
+
+
 # 2025-08-07
 
 Active: Frans, Anna, Lili
@@ -29,9 +76,6 @@ GMS-ARTIC:
 
 ViralRecon:
 - Anna: finished blastn module update for nf-core, though it is unsure if it will be included in nf-core as it is not testable within nf-core frames due to dependancy on other things needed to perform the test.
-
-Notices:
-Paula is wondering about a status of AMR and long-read track in Jasen. Olivia tested AMR, it works well for them. Katja summarised work on Jasen: open issues about updating Chewbbaca and Virulencefinder, missing parsing for qc in prp.
 
 ___
 
