@@ -1,3 +1,50 @@
+# 2025-09-04
+
+Active: Leila, Markus, Ryan, Katja, Samuel, Lili, Frans, Mårten, Olivia
+Listening: Daniel S, Daniel J, Abigayle, Sarai, Paula
+
+Project Updates
+
+JASEN:
+- Katja: added additional output for NanoPlot
+
+Bonsai:
+- Katja: added parsing for NanoPlot results
+- Markus: how to use Sourmash, Sourmash released new db format
+
+16S
+- Frans: new release, several patches
+- Samuel and Ryan will become admins for the pipeline
+- Ryan fixed a bug when no reads are left after filtering
+- update dev when starting to work on it, merge to main as soon as possible
+
+Taxprofiler:
+- Lili: fixed bug in Diamond, could not run for paired-end read
+- patch relese last week, fixed many bugs
+- Sofia working with metacache
+
+Metaval:
+- PR ready for review
+- Lili: combine resut from Metaval and Taxprofiler
+- syntax change in nextflow, adapting it in Metaval, aiming to present it on hackathon in October
+
+Meta-Vis:
+- N/A
+
+GMS-ARTIC:
+- N/A
+
+ViralRecon:
+- Sarai, main developer of ViralRecon working with Lili
+
+Meta-AMR:
+Leila - waiting for feedback, after that it goes public
+
+Notices:
+- new bioinformatician in Örebrö: Abigayle, previously working in Sth
+- further discussion about 16S after the status meeting
+
+
 # 2025-08-21
 
 Active: Leila, Markus, Subazini, Ryan, Isak, Katja, Jonas, Ida
