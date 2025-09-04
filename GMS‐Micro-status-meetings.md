@@ -1,4 +1,4 @@
-# 2025-09-21
+# 2025-08-21
 
 Active: Leila, Markus, Subazini, Ryan, Isak, Katja, Jonas, Ida
 
