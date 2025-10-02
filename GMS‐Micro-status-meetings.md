@@ -1,8 +1,8 @@
 # 2025-10-02
 
-Active: Leila, Ryan, Samuel, Lili, Mårten, Anna
-Listening: 
-Away?: Markus, Katja, Isak, Olivia, Daniel S, Daniel J, Abigayle, Sarai, Paula
+- Active: Leila, Ryan, Samuel, Lili, Sofia, Mårten, Anna
+- Listening: 
+- Away?: Markus, Katja, Isak, Olivia, Daniel S, Daniel J, Abigayle, Sarai, Paula
 
 Notices:
 - Mårten will present at the GMS informatics advisory board in Uppsala on Oct 8th, instead of Isak.
