@@ -1,3 +1,79 @@
+# 2025-10-02
+
+Active: Leila, Ryan, Samuel, Lili, Mårten, Anna
+Listening: 
+Away?: Markus, Katja, Isak, Olivia, Daniel S, Daniel J, Abigayle, Sarai, Paula
+
+Notices:
+- Mårten will present at the GMS informatics advisory board in Uppsala on Oct 8th, instead of Isak.
+- Asking each project lead to send a slide with a summary of the pipeline, with info about:
+  - What it does
+  - People & Centers involved
+  - Tech stack (nf-core/nextflow/snakemake/web-app, etc) (open source vs proprietary code)
+  - Development status
+  - Who's using it
+  - We put a note about "slide-responsible" for each project below.
+  - Find the slides [here](https://docs.google.com/presentation/d/1s3Uc9oGjEZf0ZWdbb9nDycp6ZkmnIx3E0Gzo8Wu5eR0/edit?usp=sharing)
+
+JASEN:
+- E. faecium PR is in review
+- Waiting on ChewBBACA update before merging Katja's PR
+- CI storage is too small for even a single pipeline
+- Katja will make it optional whether to mask polymorphic sites
+- Slide-responsible: Ryan
+
+Bonsai:
+- Ryan:A somewhat big update is coming:
+  - Still updating the minHash database service
+  - Work going on in the LIMS interface
+- Slide-responsible: Ryan
+
+16S:
+- A bigger new release v0.5.0 is out, with an nf-core update and more.
+- The project has changed name to TRANA
+- Ryan: Has created a graphical interface, Eyrie, based on Python/Flask for viewing output from the pipeline.
+  - Repo: https://github.com/SMD-Bioinformatics-Lund/eyrie
+  - Needs Docker > 18.4?
+- Ryan: Otherwise working on putting into production
+- Stockholm working on putting into production
+- Slide-responsible: Mårten
+
+Taxprofiler:
+- Sofia: PR for new classifier, Melon, merged
+- Sofia: Will work on improving nf-test
+- Lili: Fixed a bug so you can now run it on PacBio data (fastq)
+- Lili: Working on generating samplesheet for MetaVal, as these are planned to be chained together, using new feature for this in Nextflow.
+- Slide-responsible: Sofia
+
+Metaval:
+- Lili: Have added IGV to the pipeline. PR ready to be merged.
+- Lili: Will then work with the end user report
+- Slide-responsible: Lili
+
+Meta-Vis:
+- (Nothing to report right now)
+- Slide-responsible: Isak?
+
+GMS-ARTIC:
+- Sofia: Trying to build container with newer version with Nextclade and Pangolin, but for some reason it takes more time when running on previous validation samples.
+- Slide-responsible: -
+
+ViralRecon:
+- Anna: Testing enterovirus with an updates blast.
+- Anna: Will be a new release this week or next week.
+- Lili: Sarai, the main developer, is currently working in Stockholm
+- Lili: Sarai will be adding a module for [sierra-local](https://github.com/PoonLab/sierra-local) for HIV resistance testing.
+- Slide-responsible: Anna
+
+Meta-AMR:
+- Leila: A first working working is now published on GitHub (CG Linköping)
+- Leila: Is in use, have been doing some projects with it.
+- Slide-responsible: Leila
+
+Notices:
+- Katja / Ida: Idea for a hackathon connected to the next physical GMS mikro workshop, to work on shared challenges.
+
+
 # 2025-09-04
 
 Active: Leila, Markus, Ryan, Katja, Samuel, Lili, Frans, Mårten, Olivia
