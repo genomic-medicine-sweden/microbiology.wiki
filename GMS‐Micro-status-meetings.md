@@ -1,3 +1,48 @@
+# 2025-10-16
+
+- Active: Samuel, Lili, Sofia, Jonas, Markus, Katja, Anna, Ryan
+- Listening: Subazini
+
+
+JASEN:
+- Katja: wgMLST issue; chewie-ns database had issue, they uploaded back all the schemes, but under different names than before; PR to correct for that waiting for a review
+- Katja: cgMLST issue; names of shemes are changing with time, so are the urls that stop working after some time; updated names to match current names, but we need to think of a more robust way to download schemes?
+- Katja: what to do with CI tests? Override them for now.
+- Samuel: configuration is not modular, how to add local settings when running the pipeline?; working on E.faecium workflow
+
+Bonsai:
+- Markus: final testing before release, making export function (for local LIS) more modular
+- Katja: PR waiting for a review
+
+Trana:
+- Samuel: there is a bug in Emu for some datasets, working on it
+- Ryan: demo of visualisation tool Eyrie
+
+Taxprofiler:
+- Sofia: working on improving nf-test
+- Lili: working on generating samplesheet for MetaVal
+
+Metaval:
+- Lili: brainstorming about how to construct a report
+
+Meta-Vis:
+- (Isak not present)
+
+GMS-ARTIC:
+- Sofia: fixed issue with container
+
+
+ViralRecon:
+- Anna: fixing minor details, release is close
+
+Meta-AMR:
+
+Notices:
+- discussing a hackathon at next in-person GMS-mikro meeting, how long time, before or after the GMS-mikro meeting? Evereyone check with their departments for how long and when could they join.
+- discussing tools for Eiyre development
+
+
+
 # 2025-10-02
 
 - Active: Leila, Ryan, Samuel, Lili, Sofia, Mårten, Anna
