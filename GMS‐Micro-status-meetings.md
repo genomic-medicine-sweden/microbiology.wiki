@@ -1,3 +1,32 @@
+#2026-10-30
+- Active: Samuel,Sofia, Jonas, Markus, Katja, Ryan,Leila,Ida
+- Listening: Annic
+
+JASEN:
+
+Bonsai:
+
+Trana:
+- Samuel: updating nanoplot, solved the bug in EMU software.
+
+
+Taxprofiler:
+- Sofia:improving nf_test, validating to add Diamond.
+
+Metaval: improving the nf_test , integrating taxprofiler to Metaval
+
+Meta-Vis:
+
+GMS-ARTIC: 
+
+ViralRecon:Anna is not present. 
+
+Meta-AMR:Improving tests.
+
+
+
+
+
 # 2025-10-16
 
 - Active: Samuel, Lili, Sofia, Jonas, Markus, Katja, Anna, Ryan
