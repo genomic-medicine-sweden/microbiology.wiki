@@ -1,6 +1,6 @@
-#2026-10-30
-- Active: Samuel,Sofia, Jonas, Markus, Katja, Ryan,Leila,Ida
-- Listening: Annic
+# 2025-10-30
+- Active: Samuel, Sofia, Markus, Ryan, Leila, Ida, Daniel JL, Olivia, Mårten
+- Listening: Annic , Paula, Abi
 
 JASEN:
 
@@ -19,9 +19,9 @@ Meta-Vis:
 
 GMS-ARTIC: 
 
-ViralRecon:Anna is not present. 
+ViralRecon: Anna is not present. 
 
-Meta-AMR:Improving tests.
+Meta-AMR: Improving tests.
 
 
 
