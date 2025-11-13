@@ -1,3 +1,46 @@
+# 2025-11-13
+- Mårten, Olivia, Markus, Leila, Katja, Lilli, Frans, Sofia, Anna, Jonas, Ryan, Abi, Samuel, Ida, Paula, Subazini
+
+JASEN:
+- Katja has made some changes – two PRs are to be merged within the next days: Flye parameter for genome size and updates for ONT tools (minimap, flye and Medaka). Some compatibility issues with Medaka.
+
+- PR for adding kleborate – some final testing to be done before merging
+
+Bonsai:
+- Awaiting kleborate
+
+TRANA:
+- New Release – V0.6.0. Added option to save down sampled reads, EMU updated to latest version (fixed crash with some datasets).
+
+Eyrie:
+- Planning on adding metadata. Yaml file from TRANA output, that is to be uploaded to Eyrie. 
+
+Taxprofiler:
+- New patch release that includes the latest nf-core template. 
+
+Metaval:
+- Continuous improvements to the pipeline
+
+Meta-Vis:
+- Meta-Vis will be stopped indefinitely.
+
+GMS-Artic:
+
+
+ViralRecon:
+- New release – V3.0
+- PR for updating blast.
+
+Meta-AMR:
+- Leila has tested it with some new datasets.
+
+Other:
+- Frans will be working 20% for Örebro, and some time will be allocated to GMS-work.
+- Hackathon in connection to the meeting in May.
+- EQA benchmarking – Currently running in JASEN in Lund. 
+
+
+
 # 2025-10-30
 - Active: Samuel, Sofia, Markus, Ryan, Leila, Ida, Daniel JL, Olivia, Mårten
 - Listening: Annic , Paula, Abi
