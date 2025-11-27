@@ -1,51 +1,51 @@
 # 2025-11-27
 - Leila, Katja, Markus, Sofia, Samuel, Paula D., Ida, Jonas, Frans, Ryan   
 JASEN:
--Merged updates regarding PR. kleborate results included in json blob. 
--MRSA workflow may not work. 
+- Merged updates regarding PR. kleborate results included in json blob. 
+- MRSA workflow may not work. 
 
--All workflows should run on ci in future. Not sure if our github can handle all workflows but it might with another/paid licence. Samuel will talk to Anders.  
+- All workflows should run on ci in future. Not sure if our github can handle all workflows but it might with another/paid licence. Samuel will talk to Anders.  
 
--nanopore results were not present in json file. Katja and Ryan will talk about this.
+- nanopore results were not present in json file. Katja and Ryan will talk about this.
 Bonsai:
--Adding testdata for future.
--Ryan will talk to a contact about klebsiella test data. Well tested validation set.  
+- Adding testdata for future.
+- Ryan will talk to a contact about klebsiella test data. Well tested validation set.  
 
 TRANA:
--Samuel will fix the PR about a broken container-name
+- Samuel will fix the PR about a broken container-name
 
--Lund has done more or less a validation of TRANA. 
+- Lund has done more or less a validation of TRANA. 
 
--Stockholm, maybe in production in december. max 30000 reads, downsample. sequencing 8 hours. Expecting non-complex compositions. 
+- Stockholm, maybe in production in december. max 30000 reads, downsample. sequencing 8 hours. Expecting non-complex compositions. 
 
 Eyrie:
--Possibly release 1 on friday
--Ryan can present next meeting. 
--You can add metadata. 
--Trend analysis for specific groups e.g., specific tissues. combined with other metadata. 
+- Possibly release 1 on friday
+- Ryan can present next meeting. 
+- You can add metadata. 
+- Trend analysis for specific groups e.g., specific tissues. combined with other metadata. 
 
 Taxprofiler:
--New release out. 
--Improving test. working with review comments. 
--Working on metacache. 
+- New release out. 
+- Improving test. working with review comments. 
+- Working on metacache. 
 
 Metaval:
--Taxprofiler will now create the samplesheet for metaval. 
+- Taxprofiler will now create the samplesheet for metaval. 
 
 ViralRecon:
--Adding HIV and enterovirus.
+- Adding HIV and enterovirus.
 - Anna course now. Maybe more updates next time.
 
 Meta-AMR:
--More orginized output. 
--Ida invited Leila to the GMS slack. 
+- More orginized output. 
+- Ida invited Leila to the GMS slack. 
 
 Other:
--NGP: Questions about if ssh is ok or not. Probobly not in future but right now some developers have access do NGPc with ssh-key + password. 
+- NGP: Questions about if ssh is ok or not. Probobly not in future but right now some developers have access do NGPc with ssh-key + password. 
 
--May 4th : Samuel has booked rooms. 2 different rooms. Save the date. Time? Solna KUL. Gävlegatan 68. Booked from 0900 but the time to be there will be flexible - soft start. Check traveling possibilites and come back to Samuel. 
+- May 4th : Samuel has booked rooms. 2 different rooms. Save the date. Time? Solna KUL. Gävlegatan 68. Booked from 0900 but the time to be there will be flexible - soft start. Check traveling possibilites and come back to Samuel. 
 
--Videos from IMMEM is - see Jasen channel. 
+- Videos from IMMEM is - see Jasen channel. 
 
 # 2025-11-13
 - Mårten, Olivia, Markus, Leila, Katja, Lilli, Frans, Sofia, Anna, Jonas, Ryan, Abi, Samuel, Ida, Paula, Subazini
