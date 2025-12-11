@@ -1,3 +1,31 @@
+# 2025-12-1
+- Leila, Anna, Katja, Markus, Sofia, Ida, Jonas, Frans, Ryan, Lili, Mårten, Samuel
+
+Metadata:
+As everything will be on cloud the suggestion is to use sample date and (hospital) postal number to hold the metadata minimal but sufficient for the pipelines.
+
+
+Running flagship:
+2 months can be sufficient time to run the data, if everything is set up and work stable.
+
+
+Documentation:
+Went through a suggestion for documentation-scheme for NGP. 
+
+
+Taxprofiler:
+Bug in the latest version. If you want to use Kraken unique use v1.2.4 . 
+
+TRANA:
+There are suggestions to add more species to the default DB. Ida will invite for a meeting regarding TRANA DB through the slack.
+
+Samuel presented a GUI for connecting barcodes with lab-eans. Link:https://github.com/samuell/bartender
+
+JASEN:
+Katja will update nanoplot together with other long read software.
+
+
+
 # 2025-11-27
 - Leila, Katja, Markus, Sofia, Samuel, Paula D., Ida, Jonas, Frans, Ryan   
 JASEN:
