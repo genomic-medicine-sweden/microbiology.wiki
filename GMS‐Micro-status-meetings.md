@@ -1,3 +1,17 @@
+# 2026-01-08
+
+- Sanna, Jonas, Markus, Samuel, Olivia, Mårten, Abi, Anna, Ida.
+
+Everyone has been on winter-holiday and it is status quo in the development.
+
+- Hackathon
+4th of May. Will have to decide when to start at a future meeting when more participants are present. 
+
+- TRANA:
+Stockholm will soon look at ITS implementation.
+
+
+
 # 2025-12-11
 
 - Leila, Anna, Katja, Markus, Sofia, Ida, Jonas, Frans, Ryan, Lili, Mårten, Samuel
