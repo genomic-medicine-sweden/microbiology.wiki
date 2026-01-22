@@ -2,15 +2,16 @@
 
 Olivia, Mårten, Leila, Kennedy, Markus, Erika, Jan, Anna, Paula, Jonas, Sofia, Daniel, Ida
 
-- JASEN
-Katja working on finishing up the long-read track for MRSA. Some minor changes needed as well before it can be tested and released.
+JASEN:
+- Katja working on finishing up the long-read track for MRSA. Some minor changes needed as well before it can be tested and released.
 Some installation problems with ChewBBACA. Limitations with character lengths for sample ids.
-Örebro has some test data that can be use to verify that the Klebsiella track works.
-Gothenburg looking into installing the latest JASEN version on the NGP.
+- Örebro has some test data that can be use to verify that the Klebsiella track works.
+- Gothenburg looking into installing the latest JASEN version on the NGP.
 
-- Bonsai
-Markus working on Improvements on the API and handling of data
-Not likely that Bonsai will be up-and-running on the NGP for the flagship project. Daniel will look into installation of Bonsai on the NGP.
+Bonsai:
+- Markus working on Improvements on the API and handling of data
+Not likely that Bonsai will be up-and-running on the NGP for the flagship project. 
+- Daniel will look into installation of Bonsai on the NGP.
 
 - MIMOSA
 New release – added support for Klebsiella
