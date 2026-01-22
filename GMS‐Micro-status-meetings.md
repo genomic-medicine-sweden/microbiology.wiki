@@ -1,3 +1,42 @@
+# 2026-01-22
+
+Olivia, Mårten, Leila, Kennedy, Markus, Erika, Jan, Anna, Paula, Jonas, Sofia, Daniel, Ida
+
+- JASEN
+Katja working on finishing up the long-read track for MRSA. Some minor changes needed as well before it can be tested and released.
+Some installation problems with ChewBBACA. Limitations with character lengths for sample ids.
+Örebro has some test data that can be use to verify that the Klebsiella track works.
+Gothenburg looking into installing the latest JASEN version on the NGP.
+
+- Bonsai
+Markus working on Improvements on the API and handling of data
+Not likely that Bonsai will be up-and-running on the NGP for the flagship project. Daniel will look into installation of Bonsai on the NGP.
+
+- MIMOSA
+New release – added support for Klebsiella
+
+- TRANA
+Ongoing discussions regarding whether the database should be updated.
+
+- Eyrie
+Ryan working on Validation reports- sequencing run information, read quality analysis and contamination analysis.
+Lund is currently validating locally
+Taxprofiler
+PR regarding nf-tests
+
+- Metaval
+Release is postponed until spring
+
+- Viralrecon
+Currently comparing results with another pipeline, if it looks good then a new version will be released
+
+- Meta-AMR
+Comparing different tools for viral genes
+
+- Other
+Need more space on github for testing.
+
+
 # 2026-01-08
 
 - Sanna, Jonas, Markus, Samuel, Olivia, Mårten, Abi, Anna, Ida.
