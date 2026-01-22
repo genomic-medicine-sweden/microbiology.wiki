@@ -9,33 +9,33 @@ Some installation problems with ChewBBACA. Limitations with character lengths fo
 - Gothenburg looking into installing the latest JASEN version on the NGP.
 
 Bonsai:
-- Markus working on Improvements on the API and handling of data
-Not likely that Bonsai will be up-and-running on the NGP for the flagship project. 
+- Markus working on Improvements on the API and handling of data. Not likely that Bonsai will be up-and-running on the NGP for the flagship project. 
 - Daniel will look into installation of Bonsai on the NGP.
 
-- MIMOSA
-New release – added support for Klebsiella
+MIMOSA:
+- New release – added support for Klebsiella
 
-- TRANA
-Ongoing discussions regarding whether the database should be updated.
+TRANA:
+- Ongoing discussions regarding whether the database should be updated.
 
-- Eyrie
-Ryan working on Validation reports- sequencing run information, read quality analysis and contamination analysis.
-Lund is currently validating locally
-Taxprofiler
-PR regarding nf-tests
+Eyrie:
+- Ryan working on Validation reports- sequencing run information, read quality analysis and contamination analysis.
+- Lund is currently validating locally
 
-- Metaval
-Release is postponed until spring
+Taxprofiler:
+- PR regarding nf-tests
 
-- Viralrecon
-Currently comparing results with another pipeline, if it looks good then a new version will be released
+Metaval:
+- Release is postponed until spring
 
-- Meta-AMR
-Comparing different tools for viral genes
+Viralrecon:
+- Currently comparing results with another pipeline, if it looks good then a new version will be released
 
-- Other
-Need more space on github for testing.
+Meta-AMR:
+- Comparing different tools for viral genes
+
+Other:
+- Need more space on github for testing.
 
 
 # 2026-01-08
