@@ -16,9 +16,6 @@ Bonsai:
 - Release candidate soon to support long read + extra analyses.
 - Has not tried installing Bonsai on NGP.
 
-MIMOSA:
--
-
 TRANA:
 - Updated eyrie-popup to generate yaml for uploading to eyrie.
 - Sthlm wanting to add ITS to TRANA.
