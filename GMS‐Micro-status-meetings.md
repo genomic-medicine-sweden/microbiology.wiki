@@ -1,3 +1,55 @@
+# 2026-02-05
+
+Ryan, Leila, Markus, Katja, Sanna, Lili, Mårten, Sofia, Anna, Ida, Samuel, Jenny, Jonas
+
+JASEN:
+- Katja tested latest version of chewbbaca - works with longer names. Schema prep doesn't work. Issue created.
+- Ryan fixed Iontorrent. Someone from Gothenburg should be responsible.
+- Increase GMS github actions computational resources for JASEN automated ci to run.
+- How to handle testing all the profiles/sequencing platforms. Add comprehensive dataset. Assign someone responsible for functional testing?
+- Documentation on level of maintenance that developers provide. Add where and what profiles are used in production (bit complex).
+- Perhaps assign people/groups/sites responsible for certain platforms that need to run tests before releases?
+- Hackathon idea: Define test dataset and documentation for testing all profiles/sequencing platforms.
+- Gothenburg plans to keep using Iontorrent.
+
+Bonsai:
+- Release candidate soon to support long read + extra analyses.
+- Has not tried installing Bonsai on NGP.
+
+MIMOSA:
+-
+
+TRANA:
+- Updated eyrie-popup to generate yaml for uploading to eyrie.
+- Sthlm wanting to add ITS to TRANA.
+- Add ITS profile that changes length that filtlong filters in order for ITS to work as well.
+- Add UNITE database. Any other suggestions?
+- ^Anyone wanting to assist?
+- Interest from Umeå, Lund, Uppsala, Örebro, Sthlm.
+
+Eyrie:
+- Ryan working on validation reports. Added QC boundaries.
+
+Taxprofiler:
+- Nf-test merged
+- Meta cache(catch?) being added.
+- Adding metaval config.
+
+Metaval:
+- Bug in extract reads channel -> release postponed.
+
+Viralrecon:
+- HIV drug resistance text in dev branch (please try!)
+- Enterovirus cutadapt problems changing results quite a lot - primer trimming not working well +  too many reads removed. 
+
+Meta-AMR:
+- Linköping interested in virus detection.
+
+Other:
+- Still need more space for testing JASEN.
+- Possible to run galaxy on NGP? Sanna will ask and get back to Mårten.
+- Hackathon starting time on Monday: 4th of May kl. 9.30 (Medical Diagnostics Karolinska).
+
 # 2026-01-22
 
 Olivia, Mårten, Leila, Kennedy, Markus, Erika, Jan, Anna, Paula, Jonas, Sofia, Daniel, Ida
