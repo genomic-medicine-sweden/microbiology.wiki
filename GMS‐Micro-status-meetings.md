@@ -1,3 +1,12 @@
+# 2026-02-19
+Sanna, Olivia, Anna, Abigyale, Ida, Katja, Leila, Mårten, Samel, Sofia, Jonas, Ryan, Markus
+
+JASEN: 
+- Chewbaca to allow for names longer then 30 bp, schema does not work anymore. 3.4.0 should work, keep that in 1.2 version of jasen. 
+- Should the short reads be filtered? should not be to many reads for the assembly. It should be within the pipeline. Ida suggested she can implement it. 
+- Klebsiella change the schema before it is implemented on the NGP. 
+
+
 # 2026-02-05
 
 Ryan, Leila, Markus, Katja, Sanna, Lili, Mårten, Sofia, Anna, Ida, Samuel, Jenny, Jonas
