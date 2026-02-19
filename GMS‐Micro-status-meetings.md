@@ -8,8 +8,33 @@ JASEN:
 - Can the 1.2 be done before 1 March? Probably. 
 - Klebsiella 1.2.1 in a near future. Need testing to know if it is easy to change species when using nanopore data. Illumina should not be a problem. 
 - Missmatch between medaka file and fly file in nextflow. Need to be debugged. 
-- 
 
+Bonsai: 
+- Trying to get things ready 
+
+TRANA:
+- Almost installed in the ngp 
+
+Eyrie:
+- Software that validates the samples you have, output useful figures for your own validation 
+
+Taxprofiler:
+- New patch release this monday, working on nanopore classifiers. 
+
+Metaval:
+- Bug testing
+
+Viralrecon:
+- HIV resistance testing, merged
+- Enterovirus on hold, working with cutadapt, considering using fastp. 
+
+Meta-AMR:
+- Tested with new data. Fix multiqc report
+
+Others: 
+- Still need more space for github
+- Galaxy dont know if we can put 
+- Permanent storage for example kraken2. Block storage. 
 
 
 # 2026-02-05
