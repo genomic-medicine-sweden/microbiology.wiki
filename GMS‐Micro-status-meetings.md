@@ -35,7 +35,7 @@ Others:
 - Still need more space for github
 - Galaxy dont know if we can put 
 - Permanent storage for example kraken2. Block storage. 
-
+- Hackaton aim to start 9:30 monday 4th may.  
 
 # 2026-02-05
 
