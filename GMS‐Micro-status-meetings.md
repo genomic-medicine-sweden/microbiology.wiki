@@ -2,9 +2,14 @@
 Sanna, Olivia, Anna, Abigyale, Ida, Katja, Leila, Mårten, Samel, Sofia, Jonas, Ryan, Markus
 
 JASEN: 
-- Chewbaca to allow for names longer then 30 bp, schema does not work anymore. 3.4.0 should work, keep that in 1.2 version of jasen. 
+- Chewbacca to allow for names longer then 30 bp, schema does not work anymore. 3.4.0 should work, keep that in 1.2 version of jasen. 
 - Should the short reads be filtered? should not be to many reads for the assembly. It should be within the pipeline. Ida suggested she can implement it. 
 - Klebsiella change the schema before it is implemented on the NGP. 
+- Can the 1.2 be done before 1 March? Probably. 
+- Klebsiella 1.2.1 in a near future. Need testing to know if it is easy to change species when using nanopore data. Illumina should not be a problem. 
+- Missmatch between medaka file and fly file in nextflow. Need to be debugged. 
+- 
+
 
 
 # 2026-02-05
