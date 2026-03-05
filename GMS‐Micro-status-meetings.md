@@ -1,3 +1,40 @@
+# 2026-03-05
+
+Olivia, Anna, Jonas, Abigayle, Jenny, MArkus, Jan, Ryan, Leila, Lili, Carl, Samuel, Sofia
+
+JASEN:
+- Ryan released new version, 1.2.0, of JASEN last week. Everything seems to be working as it should.
+- Jan has run the new version.
+- There are 12 Klebsiella panel samples available for JASEN if someone is interested.
+
+Bonsai:
+- Markus Johansson has been working on it but haven’t had too much time as he has been working on other things.
+- There will be a meeting 6/3 regarding Bonsai on the NGP.
+
+TRANA
+- Frans has had some issues accessing the NGP. Will try to solve that.
+- Version 1 should be release soon by Ryan.
+
+Taxprofiler:
+- Sofia is preparering a manuscript for Taxprofiler.
+- Hackathon next week.
+
+Metaval
+- Lili is debugging.
+- The goal to release first version before the GMS workshop (beginning of May).
+ 
+Viralrecon
+- NF-core hackathon next week.
+
+Meta-AMR:
+- There were some issues with versioning of the tools but they are fixed.
+
+Other:
+- More space on GitHub? No news here.
+- Galaxy on the NGP? They have not had time to discuss it.
+- Mårten wants TRANA to do the alignment outside of EMU. Started an issue for that. This could shorten the running time. Minimap is taking 95% of the time. Ongoing discussion to see if this would speed up things.
+
+
 # 2026-02-19
 Sanna, Olivia, Anna, Abigyale, Ida, Katja, Leila, Mårten, Samel, Sofia, Jonas, Ryan, Markus
 
