@@ -14,7 +14,7 @@ Bonsai:
 - there was a meeting about installing Bonsai on NGP - schedule another meeting to report and discuss this further
 
 TRANA:
-- Frans had a problem with access as he is not employed anymore by Region Örebrö
+- Frans had a problem with access to NGP to work on Trana installation as he is not employed anymore by Region Örebrö
 - Ryan: version 1.0 coming soon
 
 Taxprofiler:
