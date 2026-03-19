@@ -1,3 +1,44 @@
+# 2026-03-19
+
+Ryan, Mårten, Leila, Sanna, Katja, Anna, Jonas, Samuel
+Jenny Jakobsson, Jens Werling, Erika Tång Hallbäck, Kekki Jan, Per Fahlberg
+
+JASEN:
+- Katja tested the latest version of Chewbbaca and created PR
+- version is not reported in the output folder of Chewbbaca, created an issue
+
+Bonsai:
+- Marcus on vacation
+- Ryan is dividing prp into two tools: a tool that does analysis (qc step), prp only for Bonsai
+- don't pull the master branch, broken at the moment
+- there was a meeting about installing Bonsai on NGP - schedule another meeting to report and discuss this further
+
+TRANA:
+- Frans had a problem with access as he is not employed anymore by Region Örebrö
+- Ryan: version 1.0 coming soon
+
+Taxprofiler:
+- hackhaton last week
+- preparing an erticle
+- adding Centrifuge
+
+Metaval:
+- no big changes
+- Lili will prioritise work on it
+
+Viralrecon:
+- Anna: use of dual primers is now possible
+
+Meta-AMR
+- Leila asking if someone has data that could be used for testing?
+
+Other:
+- Discussions how to get access to NGP without SITHS (Could BankID be a good solution? How to know who is employed at which institution?)
+- Discussion about Galaxy: what is it, how it runs, how it would be possible to run it on NGP?
+- Erika will include a question about attending the hackathon in the registration form for the GMS workshop, will soon send out official information 
+- Katja will create a document on GitHub Microbiology site where we can collect ideas what to focus on at the hackathon
+
+
 # 2026-03-05
 
 Olivia, Anna, Jonas, Abigayle, Jenny, MArkus, Jan, Ryan, Leila, Lili, Carl, Samuel, Sofia
