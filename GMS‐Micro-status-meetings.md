@@ -20,7 +20,7 @@ TRANA:
 Taxprofiler:
 - hackhaton last week
 - preparing an erticle
-- adding Centrifuge
+- adding Centrifuger that can replace Centrifuge
 
 Metaval:
 - no big changes
