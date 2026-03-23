@@ -12,3 +12,4 @@ Trana
 - create a logo?
 - make instructions for running a pipeline clearer
 - help with integrating ITS analysis?
+- are there important issues that we can work on during hackathon?
