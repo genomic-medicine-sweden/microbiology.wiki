@@ -2,3 +2,13 @@
 **connected to a GMS-workshop 5th-6th May 2026**
 
 Suggested topics:
+
+Jasen
+- prioritise addition of new microorganism-specific workflows; how big/small should a pipeline be?
+- should it be nf-core compatible?
+- are there important issues that we can work on during hackathon?
+
+Trana
+- create a logo?
+- make instructions for running a pipeline clearer
+- help with integrating ITS analysis?
