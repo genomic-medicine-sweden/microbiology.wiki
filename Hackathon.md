@@ -6,6 +6,7 @@ Suggested topics:
 Jasen
 - prioritise addition of new microorganism-specific workflows; how big/small should a pipeline be?
 - should it be nf-core compatible?
+- add plasmid detection
 - are there important issues that we can work on during hackathon?
 
 Trana
