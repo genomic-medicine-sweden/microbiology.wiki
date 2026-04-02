@@ -1,3 +1,43 @@
+# 2026-04-02
+
+Olivia, Katja, David, Markus, Ryan Jonas, Ida, Leila, aron, Jens, Subazini, Anna 
+
+JASEN:
+
+- Ongoing work  on Kraken optimisation - High RAM usage when processing many samples is causing crashes. Requires  80-100 Gb RAM per node.  The optimisation will be introduced as an opt-in setting. 
+- Version 1.3 expected within the next few week - module and database updates along with the Kraken optimisation
+
+Bonsai:
+- Adapting to new data formats, requiring some restructuring.
+- Planning the next release. 
+- Initial set-up on NGP, attempting to load real data but encountering problems with Bonsai refusing the import, no problems with the mock data. 
+
+TRANA: 
+- awaiting Review to merge dev into main -  Contains a substantial number of updates.
+
+Taxprofiler: 
+
+
+Metaval:
+
+
+Viralrecon: 
+- Continued work on primer trimming.
+
+Meta-AMR: 
+- Leila is testing it with nf-core tests, 
+
+MIMOSA: 
+- Adding a notifications module - new release expected in a couple of weeks.
+- Instance set up on NGP and tested with test data. 
+
+
+Other: 
+- GMS Workshop in May.
+- Hackathon planning document - contribute ideas on topics to cover: https://github.com/genomic-medicine-sweden/microbiology/wiki/Hackathon
+
+
+
 # 2026-03-19
 
 Ryan, Mårten, Leila, Sanna, Katja, Anna, Jonas, Samuel,
