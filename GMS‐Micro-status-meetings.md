@@ -17,28 +17,31 @@ Metaval:
 - Adding nf-test (Sofia)
 
 JASEN:
-- release 1.3 soon
+- release 1.3 soon. 
+- Clare variant calling
 
 Bonsai:
-- 
+- Status quo --> progress
+- Working towards integration and compatibility of Bonsai for NGP
+- patch for handling samtools
 
 TRANA: 
-- Unite database, EMU caller
-
-Taxprofiler: 
-
-
-Metaval:
-
+- Unite database (ITS), EMU caller
+- Pre-production release v0.6.1
+- New major release soon: v1.0.0, compatible with Eyrie 
+- Installation of TRANA GridION - readme file (https://github.com/genomic-medicine-sweden/trana-setup-gridion)
+- New metric (median aligned identity) based on raw alignments for each taxon against the taxon database (before EMU) **requires SAM files** (keep files)
+- (Html report generation/new metric implement into TRANA/EMU?)
 
 Viralrecon: 
-- 
+- Primer-trimming (enterovirus) - Large PR incoming (goal to be completed by next meeting)
 
 Meta-AMR: 
-- 
+- Updated all tools and issues from latest update.
 
 MIMOSA: 
-- 
+- readthedocs improvements.
+- MIMOSA may have to change name
 
 Other: 
 - GMS Workshop in May. Sign up, last day is 2026-04-17.
