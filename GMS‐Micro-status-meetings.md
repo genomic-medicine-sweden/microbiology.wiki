@@ -1,9 +1,10 @@
 # 2026-04-16
 
 Metaval:
+- Ignored analysis for a list of phages (Lili)
+- Updated the pipeline following the Nextflow strict syntax rules (Lili & Sofia)
 - Working on generating a html report (Lili)
 - Adding nf-test (Sofia)
-
 
 # 2026-04-02
 
