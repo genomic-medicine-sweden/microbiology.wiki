@@ -3,6 +3,11 @@
 
 Suggested topics:
 
+General
+- Report generation
+- OpenOnDemand integration
+- 
+
 Jasen
 - prioritise addition of new microorganism-specific workflows; how big/small should a pipeline be?
 - should it be nf-core compatible?
