@@ -1,10 +1,17 @@
+# 2026-04-16
+
+Metaval:
+- Working on generating a html report (Lili)
+- Adding nf-test (Sofia)
+
+
 # 2026-04-02
 
 Olivia, Katja, David, Markus, Ryan Jonas, Ida, Leila, aron, Jens, Subazini, Anna 
 
 JASEN:
 
-- Ongoing work  on Kraken optimisation - High RAM usage when processing many samples is causing crashes. Requires  80-100 Gb RAM per node.  The optimisation will be introduced as an opt-in setting. 
+- Ongoing work on Kraken optimisation - High RAM usage when processing many samples is causing crashes. Requires  80-100 Gb RAM per node.  The optimisation will be introduced as an opt-in setting. 
 - Version 1.3 expected within the next few week - module and database updates along with the Kraken optimisation
 
 Bonsai:
