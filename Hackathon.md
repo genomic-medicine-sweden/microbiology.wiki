@@ -38,7 +38,8 @@ Trana
 - help with integrating ITS analysis? ***
 - are there important issues that we can work on during hackathon?
 
-Viral recon
+Viralrecon
+- Add a new feature `lowfreq` to the pipeline
 
 Metaval
 - Generate metromap.
