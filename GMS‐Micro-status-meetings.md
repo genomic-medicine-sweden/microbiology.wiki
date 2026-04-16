@@ -26,7 +26,7 @@ Bonsai:
 - patch for handling samtools
 
 TRANA: 
-- Unite database (ITS), EMU caller
+- Unite database (ITS)
 - Pre-production release v0.6.1
 - New major release soon: v1.0.0, compatible with Eyrie 
 - Installation of TRANA GridION - readme file (https://github.com/genomic-medicine-sweden/trana-setup-gridion)
