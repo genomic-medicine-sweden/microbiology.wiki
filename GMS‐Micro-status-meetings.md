@@ -1,5 +1,9 @@
 # 2026-04-16
 
+Mårten, Katja, Anna N, Ida K, Jens, Johan, Markus J, Ryan, Leila, Per, Samuel, Subazini, David, Jan, Abi
+
+**Hackathon planning document** - contribute and discuss ideas on topics to cover: https://github.com/genomic-medicine-sweden/microbiology/wiki/Hackathon
+
 Taxprofiler:
 - New release out: 3 nanopore classifiers are now supported
 - strict nextflow syntax 
@@ -11,6 +15,37 @@ Metaval:
 - Updated the pipeline following the Nextflow strict syntax rules (Lili & Sofia)
 - Working on generating a html report (Lili)
 - Adding nf-test (Sofia)
+
+JASEN:
+- release 1.3 soon
+
+Bonsai:
+- 
+
+TRANA: 
+- Unite database, EMU caller
+
+Taxprofiler: 
+
+
+Metaval:
+
+
+Viralrecon: 
+- 
+
+Meta-AMR: 
+- 
+
+MIMOSA: 
+- 
+
+Other: 
+- GMS Workshop in May. Sign up, last day is 2026-04-17.
+- Hackathon agenda
+- **Hackathon planning document** - contribute and discuss ideas on topics to cover: https://github.com/genomic-medicine-sweden/microbiology/wiki/Hackathon
+(what to prioritise, who should work on them etc...)
+- Slack - join the GMS microbiology channel
 
 # 2026-04-02
 
