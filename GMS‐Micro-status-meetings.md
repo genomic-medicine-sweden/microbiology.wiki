@@ -1,5 +1,11 @@
 # 2026-04-16
 
+Taxprofiler:
+- New release out: 3 nanopore classifiers are now supported
+- strict nextflow syntax 
+- nf-tests for all profiles
+- Working on the taxprofiler manuscript - deadline: end of April
+
 Metaval:
 - Ignored analysis for a list of phages (Lili)
 - Updated the pipeline following the Nextflow strict syntax rules (Lili & Sofia)
