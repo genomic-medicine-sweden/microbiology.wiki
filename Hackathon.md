@@ -10,7 +10,12 @@ Deadline 2026-04-23
 
 ## Coding/implementation/documentation topics
 
-
+Metaval
+- Generate metromap.
+- Modify `samplesheet.csv` to allow reads from multiple lanes and concatenate the read files.
+- Include mapping stats to the multiple report
+- Prepare a local genome database to include representative genome assembly for each taxid.
+- Improve HTML report. 
 
 
 
