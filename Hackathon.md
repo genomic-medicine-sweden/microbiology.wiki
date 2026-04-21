@@ -6,9 +6,12 @@ Add topics under Discussion and/or Coding
 Deadline 2026-04-23
 
 ## Discussion topics
+- Jasen: wishes/plans for the future (new species, undefined species track, nf-core compatible, plasmid detection) (KS) 
 
 
 ## Coding/implementation/documentation topics
+- plasmid detection in Jasen (KS)
+- ITS implementation in Trana (KS)
 
 Metaval
 - Generate metromap.
