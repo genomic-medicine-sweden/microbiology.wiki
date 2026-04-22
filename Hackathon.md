@@ -11,7 +11,10 @@ Deadline 2026-04-23
 
 
 ## Coding/implementation/documentation topics
+Jasen
 - plasmid detection in Jasen (KS)
+
+Trana
 - ITS implementation in Trana (KS, AN)
 
 Metaval
