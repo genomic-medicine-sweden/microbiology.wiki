@@ -8,6 +8,7 @@ Deadline 2026-04-23
 ## Discussion topics
 - Jasen: wishes/plans for the future (new species, undefined species track, nf-core compatible, plasmid detection) (KS,JB, IK)
 - standardisation of QC - shape recommendations (KS)
+- validation data for jasen (IK)
 
 
 ## Coding/implementation/documentation topics
@@ -16,7 +17,8 @@ Jasen
 
 Trana
 - ITS implementation in Trana (KS, AN, RJK, JB, IK)
-  - KronaTools import for UNITE databaseKronaTools import for UNITE database
+  - KronaTools import for UNITE database
+  - Include UNITE species hypotheses in emu db/TRANA output (IK)
 
 Metaval
 - Prepare a local genome database to include representative genome assembly for each taxid (need help).
