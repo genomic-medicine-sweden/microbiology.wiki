@@ -12,7 +12,7 @@ Deadline 2026-04-23
 
 ## Coding/implementation/documentation topics
 - plasmid detection in Jasen (KS)
-- ITS implementation in Trana (KS, Anna N)
+- ITS implementation in Trana (KS, AN)
 
 Metaval
 - Prepare a local genome database to include representative genome assembly for each taxid (need help).
