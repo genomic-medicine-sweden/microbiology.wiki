@@ -16,7 +16,7 @@ Jasen
 
 Trana
 - ITS implementation in Trana (KS, AN, RJK)
-- - KronaTools import for UNITE database
+  - KronaTools import for UNITE database
 
 Metaval
 - Prepare a local genome database to include representative genome assembly for each taxid (need help).
