@@ -15,7 +15,7 @@ Jasen
 - plasmid detection in Jasen (KS)
 
 Trana
-- ITS implementation in Trana (KS, AN)
+- ITS implementation in Trana (KS, AN, RJK)
 
 Metaval
 - Prepare a local genome database to include representative genome assembly for each taxid (need help).
