@@ -6,7 +6,7 @@ Add topics under Discussion and/or Coding
 Deadline 2026-04-23
 
 ## Discussion topics
-- Jasen: wishes/plans for the future (new species, undefined species track, nf-core compatible, plasmid detection) (KS)
+- Jasen: wishes/plans for the future (new species, undefined species track, nf-core compatible, plasmid detection) (KS,JB)
 - standardisation of QC - shape recommendations (KS)
 
 
@@ -15,7 +15,7 @@ Jasen
 - plasmid detection in Jasen (KS)
 
 Trana
-- ITS implementation in Trana (KS, AN, RJK)
+- ITS implementation in Trana (KS, AN, RJK, JB)
   - KronaTools import for UNITE database
 
 Metaval
