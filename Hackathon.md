@@ -15,15 +15,12 @@ Deadline 2026-04-23
 - ITS implementation in Trana (KS)
 
 Metaval
-- Generate metromap.
-- Modify `samplesheet.csv` to allow reads from multiple lanes and concatenate the read files.
-- Include mapping stats to the multiple report
-- Prepare a local genome database to include representative genome assembly for each taxid.
+- Prepare a local genome database to include representative genome assembly for each taxid (need help).
+- Include alignment in the [BLAST ouput](https://blast.ncbi.nlm.nih.gov/doc/blast-topics/resultformatoptions.html#example) (need help).
+- Generate metromap (LAL).
+- Modify `samplesheet.csv` to allow reads from multiple lanes and concatenate the read files (SST).
+- Include mapping stats/spades to the MultiQC report
 - Improve HTML report. 
-
-
-
-
 
 
 ## Historical Suggested topics:
