@@ -9,6 +9,9 @@ Deadline 2026-04-23
 - Jasen: wishes/plans for the future (new species, undefined species track, nf-core compatible, plasmid detection) (KS,JB, IK)
 - standardisation of QC - shape recommendations (KS)
 - validation data for jasen (IK)
+- Publication plans
+  - Zenodo
+
 
 
 ## Coding/implementation/documentation topics
