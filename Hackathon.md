@@ -5,14 +5,14 @@ Add your name to the topic you are interested in.
 Add topics under Discussion and/or Coding 
 Deadline 2026-04-23
 
-Preliminary agenda: 
-9:30-11:30   Discussion topics: 1) planning development of Jasen, 2) validation & standardisation
-11:30-12:30  Lunch break
-12:30-14:30  Hands-on session 1: 1) ITS implementation in Trana, 2) Metaval, 3) plasmid analysis in Jasen
-14:30-15:00  Fika
+## Preliminary agenda:   
+9:30-11:30   Discussion topics: 1) planning development of Jasen, 2) validation & standardisation  
+11:30-12:30  Lunch break  
+12:30-14:30  Hands-on session 1: 1) ITS implementation in Trana, 2) Metaval, 3) plasmid analysis in Jasen  
+14:30-15:00  Fika  
 15:00-17:00  Hands-on session 2: see Hands-on session 1
 
-
+It would be great if everyone could do a bit of pre-reading on their topics of interest. If we come prepared with a few thoughts in advance, we can spend less time on the basics and more time actually building together! If you find any cool articles or documentation, feel free to add them here or drop them in the Slack chat so we're all on the same page! :)
 
 ## Discussion topics
 - Jasen: wishes/plans for the future (new species, undefined species track, nf-core compatible, plasmid detection) (KS,JB, IK)
