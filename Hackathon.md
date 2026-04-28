@@ -5,14 +5,21 @@ Add your name to the topic you are interested in.
 Add topics under Discussion and/or Coding 
 Deadline 2026-04-23
 
+Preliminary agenda: 
+9:30-11:30   Discussion topics: 1) planning development of Jasen, 2) validation & standardisation
+11:30-12:30  Lunch break
+12:30-14:30  Hands-on session 1: 1) ITS implementation in Trana, 2) Metaval, 3) plasmid analysis in Jasen
+14:30-15:00  Fika
+15:00-17:00  Hands-on session 2: see Hands-on session 1
+
+
+
 ## Discussion topics
 - Jasen: wishes/plans for the future (new species, undefined species track, nf-core compatible, plasmid detection) (KS,JB, IK)
 - standardisation of QC - shape recommendations (KS)
 - validation data for jasen (IK)
 - Publication plans
   - Zenodo
-
-
 
 ## Coding/implementation/documentation topics
 Jasen
