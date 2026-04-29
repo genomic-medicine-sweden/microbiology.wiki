@@ -6,7 +6,7 @@ Add topics under Discussion and/or Coding
 Deadline 2026-04-23
 
 ## Preliminary agenda:   
-9:30-11:30   Discussion topics: 1) planning development of Jasen, 2) validation & standardisation  
+9:30-11:30   Discussion topics: 1) planning development of Jasen, 2) validation & standardisation, 3) strategy for representative genomes database for metagenomics
 11:30-12:30  Lunch break  
 12:30-14:30  Hands-on session 1: 1) ITS implementation in Trana, 2) Metaval, 3) plasmid analysis in Jasen  
 14:30-15:00  Fika  
