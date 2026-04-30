@@ -23,6 +23,7 @@ It would be great if everyone could do a bit of pre-reading on their topics of i
 - validation data for jasen (IK)
 - Publication plans
   - Zenodo
+- Approaches for lab analysis automation
 
 ## Coding/implementation/documentation topics
 Jasen
