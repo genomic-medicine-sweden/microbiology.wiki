@@ -1,7 +1,8 @@
 # Hackathon, 4th May 2026 
 **connected to a GMS-workshop 5th-6th May 2026**
 
-- Venue: Gävlegatan 68, L2:02 (2 stairs) (Map: https://maps.app.goo.gl/ZvTHof1cijysywAQA )
+- Venue: Gävlegatan 68, L2:02 (2 stairs) [Map](https://maps.app.goo.gl/ZvTHof1cijysywAQA)
+  - Go in, straight as far as possible, then right through the corridor, and then right again into the next "trapphus", then go up 2 stairs, and call e.g. Samuel to get in: 070-2073732.
 
 Add your name to the topic you are interested in.
 Add topics under Discussion and/or Coding 
