@@ -1,3 +1,40 @@
+# 2026-04-30
+
+Mårten, Erika (+1), Katja, Samuel, Jonas, Abi, Johan, Lili, David, Anna, Leila, Sanna, Jens, Ida, Jenny, Ryan, Olivia
+
+** Hackathon **
+
+Proposed agenda discussed. Will start with group discussion and possibly branch out. Implementations in afternoon.
+
+Taxprofiler
+Supposed to be submitted end of May to Microbial Genomics
+
+Metaval
+Adding a static report
+
+Jasen
+Release of v 1.3 maybe today - compatible with Bonsai 2.1.1
+Variant calling now implemented for both Illumina and Nanopore. 
+
+Bonsai
+Working on v 3 relase. Version 2.1.1 is a patch to sync with Jasen (PRP) output. 
+
+
+Trana
+Make sure to have the latest version of Trana if you run the latest nextflow (26.04 - problems with config files.
+Raw alignment scores report is under development
+Stable release. 
+
+Viral recon
+Still working on some changes, nf-text
+
+Meta-AMR: 
+Updated tools. MultiQC issue fixed.
+
+MIMOSA
+New version 0.5 - changelog
+
+
 # 2026-04-16
 
 Mårten, Katja, Anna N, Ida K, Jens, Johan, Markus J, Ryan, Leila, Per, Samuel, Subazini, David, Jan, Abi
