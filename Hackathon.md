@@ -1,6 +1,8 @@
 # Hackathon, 4th May 2026 
 **connected to a GMS-workshop 5th-6th May 2026**
 
+- Venue: Gävlegatan 68, L2:02 (2 stairs) (Map: https://maps.app.goo.gl/ZvTHof1cijysywAQA )
+
 Add your name to the topic you are interested in.
 Add topics under Discussion and/or Coding 
 Deadline 2026-04-23
