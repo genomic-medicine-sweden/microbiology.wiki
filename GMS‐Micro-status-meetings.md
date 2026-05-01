@@ -78,7 +78,6 @@ Meta-AMR:
 
 MIMOSA: 
 - readthedocs improvements.
-- MIMOSA may have to change name
 
 Other: 
 - GMS Workshop in May. Sign up, last day is 2026-04-17.
