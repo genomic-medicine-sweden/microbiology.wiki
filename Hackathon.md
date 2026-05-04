@@ -6,26 +6,23 @@
 
 ## Notes from the hackathon
 
-Overview of the recent work on pipelines, challenges and future plans
-
-	* Current status of the pipelines
-	* Discussion points:
-		* Jasen: add plasmid analysis, add general bacterial workflow (not species dependant), make it similar to nf-core
-		* Metaval: how to reduce the database to bring down the run time? How to choose representative genomes for each organism?
-		* Trana: implement ITS analysis
+Overview of the recent work on pipelines, challenges and future plans  
+* Current status of the pipelines  
+* Discussion points:
+	* Jasen: add plasmid analysis, add general bacterial workflow (not species dependant), make it similar to nf-core
+	* Metaval: how to reduce the database to bring down the run time? How to choose representative genomes for each organism?
+	* Trana: implement ITS analysis
 Restructure meetings:
-	* Keep reporting short
-	* Include a topic for discussion - emphasis on sharing experiences, collecting information from different sites, suggesting recomendations 
-		* 16S interpretation
-		* Automation (collect data from the lab, report result to clinicians/LIS)
-		* Mock communities and test/validation data
-		* QC tresholds and recommended tresholds for different workflows
-		* Validation of pipelines; pipeline specific - share knowledge, collect info, create recommendations
+* Keep reporting short
+* Include a topic for discussion - emphasis on sharing experiences, collecting information from different sites, suggesting recomendations 
+	* 16S interpretation
+	* Automation (collect data from the lab, report result to clinicians/LIS)
+	* Mock communities and test/validation data
+	* QC tresholds and recommended tresholds for different workflows
+	* Validation of pipelines; pipeline specific - share knowledge, collect info, create recommendations
 
 Hands-on sessions after lunch:
 2 groups: Trana, Metaval
-
-
 
 
 ## Preliminary agenda:   
