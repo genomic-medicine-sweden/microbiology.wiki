@@ -11,7 +11,8 @@ Overview of the recent work on pipelines, challenges and future plans
 * Discussion points:
 	* Jasen: add plasmid analysis, add general bacterial workflow (not species dependant), make it similar to nf-core
 	* Metaval: how to reduce the database to bring down the run time? How to choose representative genomes for each organism?
-	* Trana: implement ITS analysis
+	* Trana: implement ITS analysis  
+
 Restructure meetings:
 * Keep reporting short
 * Include a topic for discussion - emphasis on sharing experiences, collecting information from different sites, suggesting recomendations 
