@@ -4,9 +4,29 @@
 - Venue: Gävlegatan 68, L2:02 (2 stairs) [Map](https://maps.app.goo.gl/ZvTHof1cijysywAQA)
   - Go in, straight as far as possible, then right through the corridor, and then right again into the next "trapphus", then go up 2 stairs, and call e.g. Samuel to get in: 070-2073732.
 
-Add your name to the topic you are interested in.
-Add topics under Discussion and/or Coding 
-Deadline 2026-04-23
+## Notes from the hackathon
+
+Overview of the recent work on pipelines, challenges and future plans
+
+	* Current status of the pipelines
+	* Discussion points:
+		* Jasen: add plasmid analysis, add general bacterial workflow (not species dependant), make it similar to nf-core
+		* Metaval: how to reduce the database to bring down the run time? How to choose representative genomes for each organism?
+		* Trana: implement ITS analysis
+Restructure meetings:
+	* Keep reporting short
+	* Include a topic for discussion - emphasis on sharing experiences, collecting information from different sites, suggesting recomendations 
+		* 16S interpretation
+		* Automation (collect data from the lab, report result to clinicians/LIS)
+		* Mock communities and test/validation data
+		* QC tresholds and recommended tresholds for different workflows
+		* Validation of pipelines; pipeline specific - share knowledge, collect info, create recommendations
+
+Hands-on sessions after lunch:
+2 groups: Trana, Metaval
+
+
+
 
 ## Preliminary agenda:   
 9:30-11:30   Discussion topics: 1) planning development of Jasen, 2) validation & standardisation, 3) strategy for representative, genomes database for metagenomics, review a list of bioinformaticians attending different discussion groups
@@ -18,6 +38,11 @@ Deadline 2026-04-23
 It would be great if everyone could do a bit of pre-reading on their topics of interest. If we come prepared with a few thoughts in advance, we can spend less time on the basics and more time actually building together! If you find any cool articles or documentation, feel free to add them here or drop them in the Slack chat so we're all on the same page! :)
 
 ## Discussion topics
+
+Add your name to the topic you are interested in.
+Add topics under Discussion and/or Coding 
+Deadline 2026-04-23
+
 - Jasen: wishes/plans for the future (new species, undefined species track, nf-core compatible, plasmid detection) (KS,JB, IK)
 - standardisation of QC - shape recommendations (KS)
 - validation data for jasen (IK)
