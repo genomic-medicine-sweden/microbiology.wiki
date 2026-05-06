@@ -12,7 +12,7 @@
   - Central validation, and more specific validation on each site
   - QC metrics need to be set with the sequencing in mind, making it dependent on the specific site.
   - Hard to validate wetlab and pipeline for specific sites. Hence a want for a centralized validation of pipelines.
-- More collaboration between users and bioinformaticians, maybe include some variant of this during the hackathon.
+- More collaboration between users and bioinformaticians: maybe include a session with users during a hackathon and invite them to our meetings when we will be discussing topics that are reaching beyond bioinformatics.
 - Need to have a discussion with Jens and Per (NGP) about implementing pipelines on NGP, who does which pipeline. Divide work among the bioinformatician. David hired for this bridge between NGP and bioinformaticians.
   - In the future, with guidelines on what works with NGP, we can develop more in line with those guidelines. As of now, the pipelines were developed before NGP.
 
