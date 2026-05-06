@@ -36,7 +36,7 @@ Restructure meetings:
 	* Validation of pipelines; pipeline specific - share knowledge, collect info, create recommendations
 
 Hands-on sessions after lunch:
-2 groups: Trana, Metaval
+2 groups: Trana (edited the Unite database to be used for ITS analysis), Metaval (made a plan for future work)
 
 Positive feedback, could be recurring event connected to GMS-mikro workshop
 
