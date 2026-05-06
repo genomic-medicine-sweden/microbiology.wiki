@@ -8,13 +8,14 @@
 - Audience wants a maintenance plan, written documentation of how maintenance is done of the pipeline, for example what steps do you take when something breaks/goes wrong and how extensively and in what way does it need to be verified when something in the pipeline changes
 - Validation guide, summarized from what the nodes do, describing what would be the minimal validation work needed to be done.
   - Global validation set (in-silico?): Adrian Egli (Switzerland) and Patiyan Andersson collecting and working with common datasets, could share them with GMS 
-  - Clinical genomics IVDR
+  - Clinical genomics already has a plan for IVDR, set a common way of working based on this
   - Centralise validation, so more specific validation on each site can be minimal
   - QC metrics need to be set with the type of sequencing in mind, therefore they could differ between the sites/hospitals and need to be adjusted locally.
   - Hard to validate wetlab and pipeline for smaller sites. Hence a want for a centralized validation of pipelines.
 - More collaboration between users and bioinformaticians: maybe include a session with users during a hackathon and invite them to our meetings when we will be discussing topics that are reaching beyond bioinformatics.
 - Need to have a discussion with Jens and Per (NGP) about implementing pipelines on NGP, who does which pipeline. Divide work among the bioinformatician. David hired for this bridge between NGP and bioinformaticians.
   - In the future, with guidelines on what works with NGP, we can develop more in line with those guidelines. As of now, the pipelines were developed before NGP.
+- It could be great if there would be some kind of facility/position that would help users with NGP-related matters - running the pipelines, updating them, troubleshooting when it fails...
 
 ## Notes from the hackathon
 
@@ -36,6 +37,8 @@ Restructure meetings:
 
 Hands-on sessions after lunch:
 2 groups: Trana, Metaval
+
+Positive feedback, could be recurring event connected to GMS-mikro workshop
 
 
 ## Preliminary agenda:   
