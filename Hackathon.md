@@ -5,13 +5,13 @@
   - Go in, straight as far as possible, then right through the corridor, and then right again into the next "trapphus", then go up 2 stairs, and call e.g. Samuel to get in: 070-2073732.
 
 ## Notes from discussions during presentation on day 2 of the workshop
-- Audience want a maintenance plan, written documentation of how maintenance is done of the pipeline, for example what steps do you take when something breaks/goes wrong.
+- Audience wants a maintenance plan, written documentation of how maintenance is done of the pipeline, for example what steps do you take when something breaks/goes wrong and how extensively and in what way does it need to be verified when something in the pipeline changes
 - Validation guide, summarized from what the nodes do, describing what would be the minimal validation work needed to be done.
-  - Global validation set (in-silico?): Adrian Egli (Switzerland)
+  - Global validation set (in-silico?): Adrian Egli (Switzerland) and Patiyan Andersson collecting and working with common datasets, could share them with GMS 
   - Clinical genomics IVDR
-  - Central validation, and more specific validation on each site
-  - QC metrics need to be set with the sequencing in mind, making it dependent on the specific site.
-  - Hard to validate wetlab and pipeline for specific sites. Hence a want for a centralized validation of pipelines.
+  - Centralise validation, so more specific validation on each site can be minimal
+  - QC metrics need to be set with the type of sequencing in mind, therefore they could differ between the sites/hospitals and need to be adjusted locally.
+  - Hard to validate wetlab and pipeline for smaller sites. Hence a want for a centralized validation of pipelines.
 - More collaboration between users and bioinformaticians: maybe include a session with users during a hackathon and invite them to our meetings when we will be discussing topics that are reaching beyond bioinformatics.
 - Need to have a discussion with Jens and Per (NGP) about implementing pipelines on NGP, who does which pipeline. Divide work among the bioinformatician. David hired for this bridge between NGP and bioinformaticians.
   - In the future, with guidelines on what works with NGP, we can develop more in line with those guidelines. As of now, the pipelines were developed before NGP.
