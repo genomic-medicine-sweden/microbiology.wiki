@@ -1,5 +1,35 @@
 # 2026-04-30
 
+#Agenda/Topics
+
+Testdataset?
+
+
+
+#Pipeline updates
+
+Jasen
+
+Bonsai
+
+Mimosa
+
+Trana
+
+Taxprofiler
+
+Metaval
+
+Viral recon
+
+Meta AMR
+
+
+
+
+
+# 2026-04-30
+
 Mårten, Erika (+1), Katja, Samuel, Jonas, Abi, Johan, Lili, David, Anna, Leila, Sanna, Jens, Ida, Jenny, Ryan, Olivia
 
 ** Hackathon **
