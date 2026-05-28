@@ -34,7 +34,7 @@ Meta AMR
 
 # 2026-04-30
 
-Mårten, Erika (+1), Katja, Samuel, Jonas, Abi, Johan, Lili, David, Anna, Leila, Sanna, Jens, Ida, Jenny, Ryan, Olivia
+Mårten, Erika (+1), Katja, Samuel, Jonas, Johan, Lili, David, Anna, Leila, Sanna, Jens, Ida, Jenny, Ryan, Olivia
 
 ** Hackathon **
 
