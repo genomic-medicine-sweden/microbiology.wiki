@@ -4,6 +4,8 @@
 
 Testdataset?
 
+Course 16S longread
+
 
 
 ## Pipeline updates
