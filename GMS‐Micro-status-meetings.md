@@ -36,7 +36,7 @@ Meta AMR
 
 Mårten, Erika (+1), Katja, Samuel, Jonas, Johan, Lili, David, Anna, Leila, Sanna, Jens, Ida, Jenny, Ryan, Olivia
 
-##**Hackathon**
+## **Hackathon**
 
 Proposed agenda discussed. Will start with group discussion and possibly branch out. Implementations in afternoon.
 
