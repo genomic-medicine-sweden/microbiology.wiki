@@ -15,7 +15,7 @@ Bonsai
 Mimosa
 
 Trana
-* Added branch 8-its-an for ITS analysis, WIP.
+* Anna N: Added branch 8-its-an for ITS analysis, WIP.
 
 Taxprofiler
 
@@ -24,7 +24,7 @@ Taxprofiler
 Metaval
 
 Viralrecon
-* PR pushed, will be reviewed during June most probably.
+* Anna N: PR pushed, will be reviewed during June most probably.
 
 Meta AMR
 
