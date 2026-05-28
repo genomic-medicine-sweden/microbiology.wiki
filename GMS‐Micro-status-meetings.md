@@ -2,19 +2,31 @@
 
 ## Agenda/Topics
 
-Testdataset?
-
 Course 16S longread
+1 juni och 5 juni (2 halvdagar)
+https://learning.ecdc.europa.eu/enrol/index.php?id=1258
+
+MetaAMRplus släppt officiellt på GMS-github. Some minor additions will be added (documentation etc)
+
+Testdataset
+
+https://epi2me.nanoporetech.com/dataindex/
+(add links)
+
+Hackathon
+* Allt påbörjat håller på att följas upp.
+
 
 
 
 ## Pipeline updates
 
 Jasen
-
+Klebsiella runs but not in Bonsai (yet)
 Bonsai
 
 Mimosa
+
 
 Trana
 * Anna N: Added branch 8-its-an for ITS analysis, WIP.
@@ -31,6 +43,10 @@ Viralrecon
 Meta AMR
 * MetaAMR-Plus is published on GMS GitHub: https://github.com/genomic-medicine-sweden/metaAMR-Plus
 
+
+NGP integration
+JASEN 1.3 håller på att installeras. 
+Sätter upp struktur för orkestrator. David implementerar orkestratorn som följer prover genom JASEN-BONSAI-MIMOSA
 
 
 
