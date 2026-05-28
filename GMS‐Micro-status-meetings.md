@@ -17,7 +17,8 @@ Mimosa
 Trana
 
 Taxprofiler
-Manuscript to be submitted tomorrow.
+
+* Manuscript to be submitted tomorrow.
 
 Metaval
 
