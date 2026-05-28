@@ -27,7 +27,7 @@ Viralrecon
 * Anna N: Enterovirus typing PR pushed (needs additional push from Sarai, PR-creater), will be reviewed during June most probably.
 
 Meta AMR
-
+* MetaAMR-Plus is published on GMS GitHub: https://github.com/genomic-medicine-sweden/metaAMR-Plus
 
 
 
