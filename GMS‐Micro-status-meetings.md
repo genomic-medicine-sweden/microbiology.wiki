@@ -24,7 +24,7 @@ Taxprofiler
 Metaval
 
 Viralrecon
-* Anna N: PR pushed, will be reviewed during June most probably.
+* Anna N: Enterovirus typing PR pushed (needs additional push from Sarai, PR-creater), will be reviewed during June most probably.
 
 Meta AMR
 
