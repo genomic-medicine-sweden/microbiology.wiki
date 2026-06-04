@@ -1,5 +1,7 @@
 # 2026-05-28
 
+Mårten, Jens, Ryan, Paula, Markus, Anna, Isak, Katja, Abigayle, Jenny, David, Leila, Samuel, Annick, Jonas, Ida
+
 ## Agenda/Topics
 
 Course 16S longread
