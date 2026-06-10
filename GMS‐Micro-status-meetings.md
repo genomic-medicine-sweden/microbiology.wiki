@@ -8,8 +8,11 @@ Access to HCI via sjunet?
 
 Summer-schedule for meetings?
 
-
 New attendees
+
+future presentations
+
+
 
 
 ## Pipeline updates
