@@ -1,3 +1,44 @@
+# 2026-06-11
+
+## Agenda/Topics
+
+
+Access to HCI via sjunet?
+
+
+Summer-schedule for meetings?
+
+
+New attendees
+
+
+## Pipeline updates
+
+Jasen
+
+
+Bonsai
+
+
+Mimosa
+
+
+Trana
+
+
+Taxprofiler
+
+
+Metaval
+
+
+ViralRecon
+
+
+MetaAMR-Plus
+
+
+
 # 2026-05-28
 
 Mårten, Jens, Ryan, Paula, Markus, Anna, Isak, Katja, Abigayle, Jenny, David, Leila, Samuel, Annick, Jonas, Ida
