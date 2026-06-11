@@ -33,6 +33,9 @@ Taxprofiler
 
 
 Metaval
+- Update into the latest nf-core template
+- PR of the html report is ready for review
+- Testing metaval for routine samples in Stockholm
 
 
 ViralRecon
