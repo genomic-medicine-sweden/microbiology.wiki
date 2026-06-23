@@ -1,3 +1,43 @@
+# 2026-06-15
+
+## Agenda/Topics
+
+Presentation of the NGP orchestrator by David
+
+Future presentations
+
+
+
+## Pipeline updates
+
+Jasen
+
+
+Bonsai
+
+
+Mimosa
+
+
+Trana
+
+
+Taxprofiler
+
+
+Metaval
+
+
+ViralRecon
+
+
+MetaAMR-Plus
+
+
+
+
+
+
 # 2026-06-11
 
 ## Agenda/Topics
