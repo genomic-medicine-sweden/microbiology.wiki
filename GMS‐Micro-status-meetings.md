@@ -1,4 +1,4 @@
-# 2026-06-15
+# 2026-06-25
 
 ## Agenda/Topics
 
@@ -10,28 +10,30 @@ Future presentations
 
 ## Pipeline updates
 
-Jasen
+### Jasen
 
 
-Bonsai
+### Bonsai
 
 
-Mimosa
+### Mimosa
+Configurable Maps, support for pdf-reports. Working on minor code improvements atm. 
+Application note
 
 
-Trana
+### Trana
 
 
-Taxprofiler
+### Taxprofiler
 
 
-Metaval
+### Metaval
 
 
-ViralRecon
+### ViralRecon
 
 
-MetaAMR-Plus
+### MetaAMR-Plus
 
 
 
