@@ -6,6 +6,8 @@ Presentation of the NGP orchestrator by David
 
 Future presentations
 
+ITS database UNITE and correction of wrong annotations
+
 
 
 ## Pipeline updates
@@ -22,6 +24,7 @@ Application note
 
 
 ### Trana
+- ITS database UNITE being tested and partly curated for wrong annotations.
 
 
 ### Taxprofiler
@@ -31,6 +34,7 @@ Application note
 
 
 ### ViralRecon
+- Enterovirus typing PR under review
 
 
 ### MetaAMR-Plus
