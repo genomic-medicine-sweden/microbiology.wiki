@@ -1,3 +1,45 @@
+# 2026-08-20
+
+## Agenda/Topics
+
+Migration from MongoDB to HCP
+
+Future presentations
+
+ITS database UNITE and correction of wrong annotations
+
+
+
+## Pipeline updates
+
+### Jasen
+
+
+### Bonsai
+
+
+### Mimosa
+
+
+
+### Trana
+
+
+### Taxprofiler
+
+
+### Metaval
+
+
+### ViralRecon
+
+
+### MetaAMR-Plus
+
+
+
+
+
 # 2026-06-25
 
 ## Agenda/Topics
