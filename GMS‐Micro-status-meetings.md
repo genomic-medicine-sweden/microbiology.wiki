@@ -2,9 +2,15 @@
 
 ## Agenda/Topics
 
-Migration from MongoDB to HCP
+National metagenomics meeting. Leila and Samuel will present.
 
 Future presentations
+
+* HCP capabilities
+* AI driven development - short presentation and "workshop"/discussions.
+
+Usage of HCP instead of MongoDB. 
+
 
 ITS database UNITE and correction of wrong annotations
 
@@ -14,25 +20,17 @@ ITS database UNITE and correction of wrong annotations
 
 ### Jasen
 
-
 ### Bonsai
-
 
 ### Mimosa
 
-
-
 ### Trana
-
 
 ### Taxprofiler
 
-
 ### Metaval
 
-
 ### ViralRecon
-
 
 ### MetaAMR-Plus
 
