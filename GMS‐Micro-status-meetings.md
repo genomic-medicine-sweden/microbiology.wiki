@@ -1,3 +1,28 @@
+# 2026-09-03
+
+## Agenda/Topics
+
+
+## Pipeline updates
+
+### Jasen
+
+### Bonsai
+
+### Mimosa
+
+### Trana
+
+### Taxprofiler
+
+### Metaval
+
+### ViralRecon
+
+### MetaAMR-Plus
+
+
+
 # 2026-08-20
 
 ## Agenda/Topics
