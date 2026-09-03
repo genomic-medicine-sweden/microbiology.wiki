@@ -2,6 +2,15 @@
 
 ## Agenda/Topics
 
+No topics planned.
+
+There were no updates regarding development and update of tools.
+
+Update about setting up tools on NGP:
+- Jens: rewrites of Bonsai would need to be extensive, it might be better to start from scratch to create something that will work on NGP. Looking into possible solutions at the moment.
+- David: Reference group will work on suggestion how tools should be (re)written to be compatible with NGP; they would like to here more about user requirements from microbiology group to take this into consideration when building new solutions. Outcome will also be a reference material for other users outside microbiology area.
+- Jan: update on flagship project; Jasen will run on NGP, running Bonsai and Mimosa locally in Örebro to get project going. Verify the results later (when tools are available) on NGP.
+- Orchestrator is now containerised. Any region interested in using this solution can contact David.
 
 ## Pipeline updates
 
@@ -20,6 +29,7 @@
 ### ViralRecon
 
 ### MetaAMR-Plus
+
 
 
 
