@@ -1,7 +1,7 @@
 # 2026-09-17
 
 ## Agenda/Topics
-TranaVy in Trana - thoughts?
+TranaVy in Trana - thoughts? /Anna N
 
 ## Pipeline updates
 
