@@ -1,3 +1,26 @@
+# 2026-09-17
+
+## Agenda/Topics
+TranaVy in Trana - thoughts?
+
+## Pipeline updates
+
+### Jasen
+
+### Bonsai
+
+### Mimosa
+
+### Trana
+
+### Taxprofiler
+
+### Metaval
+
+### ViralRecon
+
+### MetaAMR-Plus
+
 # 2026-09-03
 
 ## Agenda/Topics
