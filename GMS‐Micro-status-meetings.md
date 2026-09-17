@@ -1,25 +1,47 @@
 # 2026-09-17
 
+From last meeting
+* Update on rewrite of Bonsai. Still not decided, will be more meetings. 
+
+* Reference group - still planning
+
+* flagship-project: All 7 GMC have now signed the agreement for sharing data. Analysis in JASEN on NGP started
+
 ## Agenda/Topics
+
 TranaVy in Trana - thoughts? /Anna N
+  Anna presented the output from TranaVy. Everyone is positive. Local modification will be possible (and needed).  ( https://github.com/kclinmicro/TranaVy )
+
+* Start of a "yellow pages" of bioinformaticians in the SciLifeLabs general slack channel. More micro-bioinformaticians should sign up!
 
 ## Pipeline updates
 
 ### Jasen
+* integrating with the new version of Bonsai. 
+PR : adding a new organism. Annick will look at it
 
 ### Bonsai
+v 3 released. (more stable, faster, etc)
 
 ### Mimosa
+Released v 0.6.0 - full readthedocs now available.
 
 ### Trana
+flag to run faster implemented (seqtype-parameter)
 
 ### Taxprofiler
+Added decon instead of bowtie2 for human contamination. Not validated yet.
+Looking at changing from Centrifuge to Centrifuger.
 
 ### Metaval
+In a final stage before release. Planned released end of September
+
 
 ### ViralRecon
+changing to ViralReco
 
 ### MetaAMR-Plus
+Released
 
 # 2026-09-03
 
