@@ -1,3 +1,27 @@
+# 2026-10-01
+
+## Agenda/Topics
+
+
+
+## Pipeline updates
+
+### Jasen
+
+### Bonsai
+
+### Trana
+
+### Taxprofiler
+
+### Metaval
+
+### ViralRecon
+
+### MetaAMR-Plus
+
+
+
 # 2026-09-17
 
 From last meeting
