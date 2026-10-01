@@ -3,11 +3,15 @@
 ## Agenda/Topics
 
 
-### GDA SDK
+### General Data Access SDK
+Proposed toolkit to access HCP-storage. 
+
 
 ### Lund-meeting
+Coming up.
 
 ### Reference groups
+Under construction. Will be a mix of molecular biologist, bioinformaticians and MDs.
 
 
 
@@ -15,9 +19,15 @@
 
 ### Jasen
 
+Jasen 1.4.0 is ready to be tested with nanopore data (tested with Illumina data)
+
 ### Bonsai
 
+Temporary solution before GDA can be applied.
+
 ### Trana
+
+Version 1.1. released (including seqtype-parameter for faster run)
 
 ### Taxprofiler
 
