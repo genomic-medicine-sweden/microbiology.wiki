@@ -2,6 +2,9 @@
 
 ## Agenda/Topics
 
+### Lund-meeting
+
+### GDA SDK
 
 
 ## Pipeline updates
