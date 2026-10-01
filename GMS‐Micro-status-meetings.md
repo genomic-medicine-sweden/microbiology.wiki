@@ -17,6 +17,10 @@
 
 ### Taxprofiler
 
+Manuscript under revision - Deadline November, 29th.
+
+Major release including deacon as the main host removal tool in two weeks.
+
 ### Metaval
 
 ### ViralRecon
