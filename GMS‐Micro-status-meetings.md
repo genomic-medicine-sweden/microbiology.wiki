@@ -1,3 +1,32 @@
+# 2026-10-15
+
+## Agenda/Topics
+
+### EMU database
+
+###
+
+
+
+## Pipeline updates
+
+### Jasen
+
+### Bonsai
+
+### Trana
+
+### Taxprofiler
+
+### Metaval
+
+### ViralRecon
+
+### MetaAMR-Plus
+
+
+
+
 # 2026-10-01
 
 ## Agenda/Topics
