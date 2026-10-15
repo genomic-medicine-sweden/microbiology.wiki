@@ -6,6 +6,28 @@
 
 ### EMU database
 
+Stockholm will set up a repository to handle , e.g. missing species --> forces alignment to wrong species. Taxid evolution. (can handle "error corrections" to different versions of the "base EMU database" ). Anna will arrange the TRANA-reference-group-meeting.
+
+Discussions regarding different ways to handle suggestions git issues, spreadsheet, slack. Forums to discuss.  
+
+### Reference groups
+
+First user reference group will be Jasen-Bonsai-Mimosa. Already exists a structure from the "share data on NGP"-SUP.
+
+An invite will be sent out for NGP-reference group, will be two groups IT/network and bioinformatics. Contact David. For connection to NGP there is a list of local IT admins to contact.
+
+### Documentation
+
+General NGP-documentation is on the way. Reaching out to pipeline developers to NGP-installation.
+
+### Strategiska Utvecklings Projekt
+
+Under construction, important for the writing group to liase with bioinformaticians. 
+
+### Pipeline maintenance (NGP)
+
+For long term maintenance of pipelines on NGP there will be discussion with the GMS management to reserve money in the budget for this.
+
 ### Pipeline inventory (update)
 
 ### 
