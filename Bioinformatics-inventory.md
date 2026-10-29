@@ -1,5 +1,5 @@
 # Bioinformatics pipeline inventory
-Done in March 2024
+Done in November 2026
 
 ### Gothenburg
 | Pipeline | Description | Note | Clinical/Research |
@@ -44,7 +44,7 @@ Done in March 2024
 ### Umeå
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
-|epi2me-labs/wf-artic|SARS-CoV-2 typing|in use|clinical|
+|JASEN|MRSA typing|in validation|clinical|
 
 ### Uppsala
 | Pipeline | Description | Note | Clinical/Research |
