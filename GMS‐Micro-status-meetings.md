@@ -1,3 +1,14 @@
+# 2026-10-29
+
+## Agenda/Topics
+
+### EMU database
+
+### Pipeline inventory
+
+### Strategiska Utvecklings Projekt
+
+
 # 2026-10-15
 
 ## Agenda/Topics
