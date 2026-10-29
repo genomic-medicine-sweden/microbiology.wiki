@@ -26,10 +26,11 @@ Done in March 2024
 ### Lund
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
-|cmd-job|Bacterial epityping and virulence/amr detection|In house analysis system that is being phased out|Clinical|
+|cmd-job/cgviz|Bacterial epityping and virulence/amr detection|In house analysis system that is being phased out|Clinical|
 |sarscov2-pipe/sc2reporter|Sars-CoV-2 typing and visualisation|In house|Clinical|
-|jasen/bonsai|bacterial typing and visualisation|primary analysis for TB and MRSA from Q2 (more later 2024)|Clinical|
-|gms_16S|16S metagenomics|16S is in transitioning phase from Sanger|Clinical|
+|jasen/bonsai| Microbial WGS epityping and resistance gene detection and visualisation| In clinical routine for TB, streptococcus, spyogenes. Validating ecoli and mrsa | Clinical|
+|trana/eyrie|16S metagenomics|16S validation with Sanger|Clinical|
+|virpipa/virtitta|HCV typing and resistance marker detection| In routine |Clinical|
 
 ### Stockholm
 | Pipeline | Description | Note | Clinical/Research |
