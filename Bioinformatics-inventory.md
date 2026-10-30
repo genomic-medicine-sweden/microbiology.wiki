@@ -59,11 +59,10 @@ Done in November 2026
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
 |nf-core/taxprofiler|shotgun metagenomics|Implemented|Research|
-|JASEN|Bacterial typing|Not implemented ||
-|GMS_16S|16S metagenomics|Implemented|Research|
+|JASEN/Bonsai/MIMOSA|Bacterial typing and resistance detection + visualisation|Implemented|Research|
+|TRANA|16S metagenomics|Implemented|Clinical|
 |Ridom SeqSphere+|MRSA, MC|Implemented|Clinical|
-|1928 Diagnostics|MRSA, 16S, VRE,C.Diff|Implemented|Clinical|
-|CLC Genomics Workbench|GC-typing|Implemented|Clinical|
+|1928 Diagnostics|MRSA, VRE, C.Diff, Klebsiella|Implemented|Clinical|
+|Sensityper on Galaxy|GC-typing|Implemented|Clinical|
 |PubMLST/BIGSdb|MC|Implemented|Clinical|
 |GMS Artic|SARS-CoV-2|Implemented|Clinical (not in use)|
-
