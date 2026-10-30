@@ -49,8 +49,11 @@ Done in November 2026
 ### Uppsala
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
-|in-house pipeline|SARS-CoV-2 typing (Geneious workflow)|in use|Both|
-|in-house pipeline|16S (Geneious workflow with emu)|in validation|Both|
+|Geneious_SARS-CoV-2|SARS-CoV-2 typing (in house)|in routine|Both|
+|Geneious_metabarcoding|Species identification from 16S and ITS (in house)|16S in routine, validation pending for ITS|Both|
+|Geneious_typing|Gene panel for typing of MRSA (in house)|in routine, nextflow version in development|Both|
+|jasen|Bacterial WGS typing|validation pending for MRSA|Both|
+|nf-core/taxprofiler|Shotgun metagenomics|-|Research|
 
 ### Örebro
 | Pipeline | Description | Note | Clinical/Research |
