@@ -53,7 +53,8 @@ Done in November 2026
 |Geneious_metabarcoding|Species identification from 16S and ITS (in house)|16S in routine, validation pending for ITS|Both|
 |Geneious_typing|Gene panel for typing of MRSA (in house)|in routine, nextflow version in development|Both|
 |jasen|Bacterial WGS typing|validation pending for MRSA|Both|
-|nf-core/taxprofiler|Shotgun metagenomics|-|Research|
+|Twist ONT Viral Research panel|probe-based WGS|in house pre-processing + nf-core/taxprofiler|Research|
+|nf-core/taxprofiler|Shotgun metagenomics|various purposes|Research|
 
 ### Örebro
 | Pipeline | Description | Note | Clinical/Research |
