@@ -4,14 +4,8 @@ Done in November 2026
 ### Gothenburg
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
-|nf-core/taxprofiler| Shotgun metagenomics | In validation | Both |
-|*in-house sars cov wrapper*| wrapper around artic, Sars-CoV-2 typing | | Clinical |
-|HICCOP| Hiv typing | In use | Clinical |
-|hcv resfind| HCV resistance profiling | In use | Clinical |
-|cmv resfind| CMV resistance profiling | In use | Clinical |
-|MRSA typefind| MRSA typing | In use | Clinical |
-|HBV pipeline| HBV resistance typing | In validation | Clinical |
-
+|nf-core/taxprofiler| Shotgun metagenomics | In use | Both |
+|HICCOP| HIV typing | In use | Clinical |
 
 ### Linköping
 | Pipeline | Description | Note | Clinical/Research |
