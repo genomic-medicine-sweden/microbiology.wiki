@@ -1,3 +1,23 @@
+# 2026-11-12
+
+## Agenda/Topics
+
+## git repo
+
+hit maximum users - Mårten will follow up and "gallra". Every node sends a list of inactive users to Mårten.
+
+### EMU database
+
+Prepared for ITS integration. Setting up a bi-weekly series of meetings. Contact 16s-its-reference-group slack channel to be added. Directlink to the repo: https://github.com/genomic-medicine-sweden/16s-its-dbs
+
+### Pipeline inventory
+Almost finished
+
+### NGP update
+NGP-day 18/11 in Gothenburg. Bioinformatic User Guide on the way. David is helping out to install pipelines on NGP. 
+
+ 
+
 # 2026-10-29
 
 ## Agenda/Topics
