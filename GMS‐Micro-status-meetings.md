@@ -4,7 +4,7 @@
 
 ## git repo
 
-hit maximum users - Mårten will follow up and "gallra". Every node sends a list of inactive users to Mårten.
+hit maximum users - Mårten will follow up and prune. Every node sends a list of inactive users to Mårten.
 
 ### EMU database
 
