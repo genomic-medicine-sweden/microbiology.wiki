@@ -10,12 +10,13 @@ Done in November 2026
 ### Linköping
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
-|nf-core/taxprofiler| Shotgun metagenomics | In clinical validation | Clinical |
-|GMS_16S| 16S metagenomics| Interesting in the future | Clinical|
-|*in-house* SARS-CoV-2| SARS-CoV-2 typing| In use (will be replaced by upload to Gensam in 2024) | Clinical|
-|*in-house* Bacterial WGS typing| Species ID, MLST, spa, gene detection (MRSA, ESBL, VRE, NTM), SNP outbreak analysis | In use | Clinical|
-|*in-house* TB variants| Resistance (WHO) and lineage | In use | Clinical|
-|*in-house* NTM variants| Resistance in *M. abscessus* and *M. avium* complex | In use | Clinical|
+|Bacterial_WGS_typing| Species ID, MLST, spa-type, gene detection (MRSA, ESBL, VRE, NTM), SNP outbreak analysis | In routine use, *in-house* | Clinical|
+|TB_variants| Resistance (WHO) and lineage | In routine use, *in-house* | Clinical |
+|NTM_variants| Resistance in *M. abscessus* and *M. avium* complex | In routine use, *in-house* | Clinical |
+|nf-core/taxprofiler| Shotgun metagenomics taxonmic profiling | In routine use | Clinical |
+|metaAMR-Plus| Nextflow pipeline for long-read Nanopore metagenomic data, supporting AMR detection, plasmid and virulence factor identification and taxonomic profiling, with results in an interactive HTML report| Implemented at Clinical Genomics | Research |
+|JASEN/Bonsai/MIMOSA| Bacterial typing and resistance detection + visualisation | In testing | Research |
+|SARS-CoV-2_pangolin| SARS-CoV-2 typing| *in-house*, Archived and replaced by upload to Gensam | Clinical|
 
 ### Lund
 | Pipeline | Description | Note | Clinical/Research |
