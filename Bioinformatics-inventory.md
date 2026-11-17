@@ -10,13 +10,11 @@ Done in November 2026
 ### Linköping
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
-|Bacterial_WGS_typing| Species ID, MLST, spa-type, gene detection (MRSA, ESBL, VRE, NTM), SNP outbreak analysis | In routine use, *in-house* | Clinical|
-|TB_variants| Resistance (WHO) and lineage | In routine use, *in-house* | Clinical |
-|NTM_variants| Resistance in *M. abscessus* and *M. avium* complex | In routine use, *in-house* | Clinical |
-|nf-core/taxprofiler| Shotgun metagenomics taxonmic profiling | In routine use | Clinical |
-|metaAMR-Plus| Nextflow pipeline for long-read Nanopore metagenomic data, supporting AMR detection, plasmid and virulence factor identification and taxonomic profiling, with results in an interactive HTML report| Implemented at Clinical Genomics | Research |
+|Bacterial_WGS_typing| Species ID, MLST, spa-type, gene detection, SNP analysis, TB Resistance (WHO) and lineage, *M. abscessus* and *M. avium* complex resistance (in house) | In routine use | Clinical|
+|nf-core/taxprofiler| Shotgun metagenomics taxonomic profiling | In routine use | Clinical |
+|metaAMR-Plus| Long-read metagenomics AMR detection, plasmid and virulence factor identification and taxonomic profiling, with results in an interactive HTML report | Nextflow pipeline implemented at Clinical Genomics | Research |
 |JASEN/Bonsai/MIMOSA| Bacterial typing and resistance detection + visualisation | In testing | Research |
-|SARS-CoV-2_pangolin| SARS-CoV-2 typing| *in-house*, Archived and replaced by upload to Gensam | Clinical|
+|SARS-CoV-2_pangolin| SARS-CoV-2 typing (in house) | Archived and replaced by upload to Gensam | Clinical |
 
 ### Lund
 | Pipeline | Description | Note | Clinical/Research |
