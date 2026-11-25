@@ -1,7 +1,9 @@
 # 2026-11-26
 
 ## Agenda/Topics
-
+IVDR:
+- Is there an initiative to prepare for IVDR in GMS, with focus on bioinformatic tools?
+- How are nodes preparing for it?
 
 
 
