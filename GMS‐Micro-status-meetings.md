@@ -8,6 +8,9 @@ IVDR:
 Licenses for Jasen databases
 - Have there been discussions regarding having a shared license for e.g., pubMLST and making updates retrievable from NGP for all nodes?
 
+
+ECDC GenEpi-BioTrain - Virtual Training 31 - Clinical application of Illumina sequencing in diagnostic HIV drug-resistance testing. It will take place on Tuesdays 1 and 8 December 2026 from 09:00 to 12:30 (CET) (ECDC & Karolinska University Hospital)
+
 # 2026-11-12
 
 ## Agenda/Topics
