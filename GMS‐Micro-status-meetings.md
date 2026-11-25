@@ -2,8 +2,8 @@
 
 ## Agenda/Topics
 IVDR:
-- Is there an initiative to prepare for IVDR in GMS, with focus on bioinformatic tools?
-- How are nodes preparing for it?
+- Is there an initiative to prepare for/work with IVDR in GMS, with focus on bioinformatic tools?
+- How are different nodes preparing for it?
 
 
 
