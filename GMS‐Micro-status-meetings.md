@@ -3,7 +3,7 @@
 ## Agenda/Topics
 IVDR:
 - Is there an initiative to prepare for/work with IVDR in GMS, with focus on bioinformatic tools?
-- How are different nodes preparing for it?
+- How are different nodes preparing for it? Tips about good sources: clear description of what and hoe to do it, seminars?
 
 Licenses for Jasen databases
 - Have there been discussions regarding having a shared license for e.g., pubMLST and making updates retrievable from NGP for all nodes?
