@@ -1,15 +1,34 @@
 # 2026-11-26
 
 ## Agenda/Topics
+
+SUP
+deadline tomorrow. Final Decision after December 8 but before Christmas. 
+
+Reference group for Bonsai and MIMOSA
+No invitations sent out yet.
+
 IVDR:
 - Is there an initiative to prepare for/work with IVDR in GMS, with focus on bioinformatic tools?
 - How are different nodes preparing for it? Tips about good sources: clear description of what and hoe to do it, seminars?
 
+Annick will check with Anders L regarding Stockholms work.
+
 Licenses for Jasen databases
 - Have there been discussions regarding having a shared license for e.g., pubMLST and making updates retrievable from NGP for all nodes?
 
+Ryan is organising a GMS-user (for NGP).
 
+Pipelines on NGP
+Taxprofiler, MetaAMRplus and Trana will be installed/updated on NGP, no progress yet.
+
+
+Conferences/Courses:
 ECDC GenEpi-BioTrain - Virtual Training 31 - Clinical application of Illumina sequencing in diagnostic HIV drug-resistance testing. It will take place on Tuesdays 1 and 8 December 2026 from 09:00 to 12:30 (CET) (ECDC & Karolinska University Hospital)
+Stockholm is leading this. Please register on https://learning.ecdc.europa.eu/course/view.php?id=1323
+
+Nanopore days in Copenhagen in January: https://nanoporetech.com/about/events/nanopore-days/wymm-tournordics2027
+
 
 # 2026-11-12
 
