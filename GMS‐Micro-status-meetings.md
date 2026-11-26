@@ -13,6 +13,8 @@ IVDR:
 - How are different nodes preparing for it? Tips about good sources: clear description of what and hoe to do it, seminars?
 
 Annick will check with Anders L regarding Stockholms work.
+(An early paper that can be helpful as basic reading https://www.degruyterbrill.com/document/doi/10.1515/cclm-2022-0278/html )
+
 
 Licenses for Jasen databases
 - Have there been discussions regarding having a shared license for e.g., pubMLST and making updates retrievable from NGP for all nodes?
