@@ -32,7 +32,7 @@ Done in November 2026
 |nf-core/taxprofiler| Shotgun metagenomics | | Both |
 |MUTANT|Sars-CoV-2 typing |Wrapper on GMS-Artic|Clinical|
 |Time pipeline| Determining time of HIV infection||Research|
-|GMS_16S| 16S metagenomics| Not implemented yet| Clinical|
+|TRANA|16S metagenomics|In production for some sample types|Clinical|
 
 ### Umeå
 | Pipeline | Description | Note | Clinical/Research |
