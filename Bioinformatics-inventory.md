@@ -28,7 +28,8 @@ Done in November 2026
 ### Stockholm
 | Pipeline | Description | Note | Clinical/Research |
 |---|---|---|---|
-|microSALT| Microbial WGS eppityping and resistance gene detection | Will be replaced with JASEN (Q2 2024) | Both |
+|microSALT| Microbial WGS epityping and resistance detection | Planned to be replaced with JASEN (Q3 2027) | Both |
+|1928 Diagnostics|Detailed epidemiological profiling| | Surveillance |
 |nf-core/taxprofiler| Shotgun metagenomics | | Both |
 |MUTANT|Sars-CoV-2 typing |Wrapper on GMS-Artic|Clinical|
 |Time pipeline| Determining time of HIV infection||Research|
