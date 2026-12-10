@@ -1,3 +1,24 @@
+# 2026-12-10
+
+## Agenda/Topics
+
+## Legal
+IVDR-workshop/presentation next year.
+
+Discussion regarding licences. Everyone affected will read. Will discuss more next meeting.
+
+## NGP
+New Bonsai version using data directly from HCI
+Reference groups - next year
+Bioinformatic guide - sending it out now
+
+## Pipelines
+Jasen requirements - What species are in clinical practice but not yet in JASEN?
+...
+
+## Mimosa publication accepted 
+https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag896/9137550
+
 # 2026-11-26
 
 ## Agenda/Topics
